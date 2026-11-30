@@ -49,6 +49,16 @@
   "file": "LearnPrompt__vibecoding-humanizer.jpg",
   "still": "LearnPrompt__vibecoding-humanizer.jpg"
  },
+ "NB-Corp/gpt-with-taste": {
+  "repo": "NB-Corp/gpt-with-taste",
+  "url": "https://raw.githubusercontent.com/NB-Corp/gpt-with-taste/HEAD/assets/case-first-use-en.png",
+  "alt": "Codex default vs. GPT with Taste: representative excerpts, with unnecessary self",
+  "score": -0.1,
+  "type": "image/png",
+  "bytes": 299402,
+  "file": "NB-Corp__gpt-with-taste.jpg",
+  "still": "NB-Corp__gpt-with-taste.jpg"
+ },
  "SadhvikChirunomula/measured-humanizer": {
   "repo": "SadhvikChirunomula/measured-humanizer",
   "url": "https://raw.githubusercontent.com/SadhvikChirunomula/measured-humanizer/HEAD/docs/measured_humanizer_preview.jpg",
@@ -118,6 +128,16 @@
   "bytes": 812825,
   "file": "erkamyaman__unslop-anything.jpg",
   "still": "erkamyaman__unslop-anything.jpg"
+ },
+ "eugeniughelbur/clearmode": {
+  "repo": "eugeniughelbur/clearmode",
+  "url": "https://raw.githubusercontent.com/eugeniughelbur/clearmode/HEAD/media/clearcheck.gif",
+  "alt": "A terminal session: a paragraph a model wrote, then clearcheck scoring it 41.4 o",
+  "score": 2.5,
+  "type": "image/gif",
+  "bytes": 371218,
+  "file": "eugeniughelbur__clearmode.gif",
+  "still": "eugeniughelbur__clearmode.jpg"
  },
  "felipebasurto/unslop-ui": {
   "repo": "felipebasurto/unslop-ui",
@@ -198,6 +218,26 @@
   "bytes": 1094315,
   "file": "marcosnovo__unslop-design.gif",
   "still": "marcosnovo__unslop-design.jpg"
+ },
+ "mgiovani/stopslop": {
+  "repo": "mgiovani/stopslop",
+  "url": "https://raw.githubusercontent.com/mgiovani/stopslop/main/assets/demo.gif",
+  "alt": "stopslop demo",
+  "score": 4.8,
+  "type": "image/gif",
+  "bytes": 372127,
+  "file": "mgiovani__stopslop.gif",
+  "still": "mgiovani__stopslop.jpg"
+ },
+ "mocasus/unprompted": {
+  "repo": "mocasus/unprompted",
+  "url": "https://raw.githubusercontent.com/mocasus/unprompted/HEAD/assets/compare/ui/without.png",
+  "alt": "Before: dark slate landing page with purple-pink neon gradients, glowing blur or",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 742133,
+  "file": "mocasus__unprompted.jpg",
+  "still": "mocasus__unprompted.jpg"
  },
  "ormeilu/avoid-ai-writing-russian": {
   "repo": "ormeilu/avoid-ai-writing-russian",
