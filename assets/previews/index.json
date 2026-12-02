@@ -229,16 +229,6 @@
   "file": "mgiovani__stopslop.gif",
   "still": "mgiovani__stopslop.jpg"
  },
- "mocasus/unprompted": {
-  "repo": "mocasus/unprompted",
-  "url": "https://raw.githubusercontent.com/mocasus/unprompted/HEAD/assets/compare/ui/without.png",
-  "alt": "Before: dark slate landing page with purple-pink neon gradients, glowing blur or",
-  "score": 1.65,
-  "type": "image/png",
-  "bytes": 742133,
-  "file": "mocasus__unprompted.jpg",
-  "still": "mocasus__unprompted.jpg"
- },
  "ormeilu/avoid-ai-writing-russian": {
   "repo": "ormeilu/avoid-ai-writing-russian",
   "url": "https://raw.githubusercontent.com/ormeilu/avoid-ai-writing-russian/HEAD/docs/demo.gif",
