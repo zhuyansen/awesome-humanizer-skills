@@ -6,6 +6,7 @@ authors and stay under the license of the project they come from. To have one re
 
 | File | Project | License | Original |
 |---|---|---|---|
+| `AISoltani__humanizer-omni.gif` | [AISoltani/humanizer-omni](https://github.com/AISoltani/humanizer-omni) | MIT | [source](https://raw.githubusercontent.com/AISoltani/humanizer-omni/HEAD/assets/signal.gif) |
 | `alchaincyf__tramstop-skill.jpg` | [alchaincyf/tramstop-skill](https://github.com/alchaincyf/tramstop-skill) | MIT | [source](https://raw.githubusercontent.com/alchaincyf/fanbox/master/assets/promo-banner.jpg) |
 | `anhnx000__viet-nhu-nguoi.jpg` | [anhnx000/viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) | MIT | [source](https://raw.githubusercontent.com/anhnx000/viet-nhu-nguoi/HEAD/assets/vi-du-slide.png) |
 | `AntonioCardenas__unmistakable.jpg` | [AntonioCardenas/unmistakable](https://github.com/AntonioCardenas/unmistakable) | MIT | [source](https://raw.githubusercontent.com/AntonioCardenas/unmistakable/HEAD/assets/unmistakable-showcase.png) |
