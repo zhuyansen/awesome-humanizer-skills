@@ -219,6 +219,16 @@
   "file": "imrangadzhiev__anti-slop.jpg",
   "still": "imrangadzhiev__anti-slop.jpg"
  },
+ "jordan-gibbs/prosode": {
+  "repo": "jordan-gibbs/prosode",
+  "url": "https://raw.githubusercontent.com/jordan-gibbs/prosode/HEAD/assets/social-preview.png",
+  "alt": "Prosode - Private writing-style LoRAs for your coding agent",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 353297,
+  "file": "jordan-gibbs__prosode.jpg",
+  "still": "jordan-gibbs__prosode.jpg"
+ },
  "kjmagnan1s/anti-slop": {
   "repo": "kjmagnan1s/anti-slop",
   "url": "https://raw.githubusercontent.com/kjmagnan1s/anti-slop/HEAD/assets/anti-slop.gif",
