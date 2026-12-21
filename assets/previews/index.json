@@ -89,6 +89,16 @@
   "file": "SadhvikChirunomula__measured-humanizer.jpg",
   "still": "SadhvikChirunomula__measured-humanizer.jpg"
  },
+ "TegarTheGreat/SuperMD": {
+  "repo": "TegarTheGreat/SuperMD",
+  "url": "https://raw.githubusercontent.com/TegarTheGreat/SuperMD/HEAD/docs/assets/eval-full.png",
+  "alt": "Per-scenario table: hard slop hits, word counts, blind judge winner, and probe r",
+  "score": 1.25,
+  "type": "image/png",
+  "bytes": 532549,
+  "file": "TegarTheGreat__SuperMD.jpg",
+  "still": "TegarTheGreat__SuperMD.jpg"
+ },
  "alchaincyf/tramstop-skill": {
   "repo": "alchaincyf/tramstop-skill",
   "url": "https://raw.githubusercontent.com/alchaincyf/fanbox/master/assets/promo-banner.jpg",
@@ -318,6 +328,16 @@
   "bytes": 163366,
   "file": "techwithtk__nopurple.jpg",
   "still": "techwithtk__nopurple.jpg"
+ },
+ "tisankanj/slop-check": {
+  "repo": "tisankanj/slop-check",
+  "url": "https://raw.githubusercontent.com/tisankanj/slop-check/HEAD/docs/demo.png",
+  "alt": "slop-check output on a 16-line change: 10 findings, slop score 100, Pure slop",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 234013,
+  "file": "tisankanj__slop-check.jpg",
+  "still": "tisankanj__slop-check.jpg"
  },
  "trina-app/community-humanizer": {
   "repo": "trina-app/community-humanizer",
