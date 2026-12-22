@@ -31,6 +31,7 @@ authors and stay under the license of the project they come from. To have one re
 | `makim-414__taster.jpg` | [makim-414/taster](https://github.com/makim-414/taster) | MIT | [source](https://raw.githubusercontent.com/makim-414/taster/HEAD/apps/web/public/compare/after-780.jpg) |
 | `marcosnovo__unslop-design.gif` | [marcosnovo/unslop-design](https://github.com/marcosnovo/unslop-design) | MIT | [source](https://raw.githubusercontent.com/marcosnovo/unslop-design/HEAD/assets/refil-mapa.gif) |
 | `mgiovani__stopslop.gif` | [mgiovani/stopslop](https://github.com/mgiovani/stopslop) | MIT | [source](https://raw.githubusercontent.com/mgiovani/stopslop/main/assets/demo.gif) |
+| `Miki000000__deslopfy.jpg` | [Miki000000/deslopfy](https://github.com/Miki000000/deslopfy) | Apache-2.0 | [source](https://raw.githubusercontent.com/Miki000000/deslopfy/HEAD/assets/demo.png) |
 | `NB-Corp__gpt-with-taste.jpg` | [NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste) | MIT | [source](https://raw.githubusercontent.com/NB-Corp/gpt-with-taste/HEAD/assets/case-first-use-en.png) |
 | `ormeilu__avoid-ai-writing-russian.gif` | [ormeilu/avoid-ai-writing-russian](https://github.com/ormeilu/avoid-ai-writing-russian) | MIT | [source](https://raw.githubusercontent.com/ormeilu/avoid-ai-writing-russian/HEAD/docs/demo.gif) |
 | `phuryn__work-humanizer.jpg` | [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer) | MIT | [source](https://raw.githubusercontent.com/phuryn/work-humanizer/HEAD/evidence/charts/example@2x.png) |

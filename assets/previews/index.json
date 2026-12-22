@@ -69,6 +69,16 @@
   "file": "LearnPrompt__vibecoding-humanizer.jpg",
   "still": "LearnPrompt__vibecoding-humanizer.jpg"
  },
+ "Miki000000/deslopfy": {
+  "repo": "Miki000000/deslopfy",
+  "url": "https://raw.githubusercontent.com/Miki000000/deslopfy/HEAD/assets/demo.png",
+  "alt": "Plausible AI-written Rust that compiles, passes clippy and its test, and still h",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 734779,
+  "file": "Miki000000__deslopfy.jpg",
+  "still": "Miki000000__deslopfy.jpg"
+ },
  "NB-Corp/gpt-with-taste": {
   "repo": "NB-Corp/gpt-with-taste",
   "url": "https://raw.githubusercontent.com/NB-Corp/gpt-with-taste/HEAD/assets/case-first-use-en.png",
