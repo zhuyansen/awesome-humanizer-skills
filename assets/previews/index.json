@@ -159,6 +159,16 @@
   "file": "changemaner__design-taste-frontend.jpg",
   "still": "changemaner__design-taste-frontend.jpg"
  },
+ "dante01yoon/slop-zero": {
+  "repo": "dante01yoon/slop-zero",
+  "url": "https://raw.githubusercontent.com/dante01yoon/slop-zero/HEAD/assets/analyze-example.png",
+  "alt": "slop-zero marks 16 phrases in a sample paragraph and lists a reason and a fix fo",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 182937,
+  "file": "dante01yoon__slop-zero.jpg",
+  "still": "dante01yoon__slop-zero.jpg"
+ },
  "erkamyaman/unslop-anything": {
   "repo": "erkamyaman/unslop-anything",
   "url": "https://raw.githubusercontent.com/erkamyaman/unslop-anything/HEAD/docs/before-after.png",
