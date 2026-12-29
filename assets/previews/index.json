@@ -19,6 +19,16 @@
   "file": "AntonioCardenas__unmistakable.jpg",
   "still": "AntonioCardenas__unmistakable.jpg"
  },
+ "FuzailFr/antigravity-essentials": {
+  "repo": "FuzailFr/antigravity-essentials",
+  "url": "https://raw.githubusercontent.com/FuzailFr/antigravity-essentials/HEAD/assets/social-preview.png",
+  "alt": "Antigravity Essentials",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 326047,
+  "file": "FuzailFr__antigravity-essentials.jpg",
+  "still": "FuzailFr__antigravity-essentials.jpg"
+ },
  "Guksu/suta": {
   "repo": "Guksu/suta",
   "url": "https://raw.githubusercontent.com/Guksu/suta/HEAD/docs/assets/as-is-to-be.jpg",
@@ -98,6 +108,16 @@
   "bytes": 1089492,
   "file": "SadhvikChirunomula__measured-humanizer.jpg",
   "still": "SadhvikChirunomula__measured-humanizer.jpg"
+ },
+ "TegarTheGreat/SuperMD": {
+  "repo": "TegarTheGreat/SuperMD",
+  "url": "https://raw.githubusercontent.com/TegarTheGreat/SuperMD/HEAD/docs/assets/eval-full.png",
+  "alt": "Per-scenario table: hard slop hits, word counts, blind judge winner, and probe r",
+  "score": 1.25,
+  "type": "image/png",
+  "bytes": 532549,
+  "file": "TegarTheGreat__SuperMD.jpg",
+  "still": "TegarTheGreat__SuperMD.jpg"
  },
  "alchaincyf/tramstop-skill": {
   "repo": "alchaincyf/tramstop-skill",
@@ -179,6 +199,16 @@
   "file": "eugeniughelbur__clearmode.gif",
   "still": "eugeniughelbur__clearmode.jpg"
  },
+ "farrashaykar/not-just-x": {
+  "repo": "farrashaykar/not-just-x",
+  "url": "https://raw.githubusercontent.com/farrashaykar/not-just-x/HEAD/docs/assets/demo.png",
+  "alt": "Real terminal output of check.mjs showing slop score 92 to 0, words 41 to 25, no",
+  "score": 1.3,
+  "type": "image/png",
+  "bytes": 23428,
+  "file": "farrashaykar__not-just-x.jpg",
+  "still": "farrashaykar__not-just-x.jpg"
+ },
  "felipebasurto/unslop-ui": {
   "repo": "felipebasurto/unslop-ui",
   "url": "https://raw.githubusercontent.com/felipebasurto/unslop-ui/HEAD/assets/before-after.png",
@@ -198,6 +228,16 @@
   "bytes": 139577,
   "file": "forjd__better-writing.gif",
   "still": "forjd__better-writing.jpg"
+ },
+ "geonwoo-jeong/japanese-humanizer": {
+  "repo": "geonwoo-jeong/japanese-humanizer",
+  "url": "https://raw.githubusercontent.com/geonwoo-jeong/japanese-humanizer/HEAD/assets/social-preview.png",
+  "alt": "japanese-humanizer — スキル未使用とスキル使用の比較",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 143023,
+  "file": "geonwoo-jeong__japanese-humanizer.jpg",
+  "still": "geonwoo-jeong__japanese-humanizer.jpg"
  },
  "heydamir/unslop": {
   "repo": "heydamir/unslop",
@@ -278,6 +318,26 @@
   "bytes": 372127,
   "file": "mgiovani__stopslop.gif",
   "still": "mgiovani__stopslop.jpg"
+ },
+ "ormeilu/avoid-ai-writing-russian": {
+  "repo": "ormeilu/avoid-ai-writing-russian",
+  "url": "https://raw.githubusercontent.com/ormeilu/avoid-ai-writing-russian/HEAD/docs/demo.gif",
+  "alt": "Детектор aiw-ru находит 14 примет ИИ-стиля в рекламном абзаце, ставит правке 0/1",
+  "score": 4.55,
+  "type": "image/gif",
+  "bytes": 483167,
+  "file": "ormeilu__avoid-ai-writing-russian.gif",
+  "still": "ormeilu__avoid-ai-writing-russian.jpg"
+ },
+ "phuryn/work-humanizer": {
+  "repo": "phuryn/work-humanizer",
+  "url": "https://raw.githubusercontent.com/phuryn/work-humanizer/HEAD/evidence/charts/example@2x.png",
+  "alt": "A reply to a customer disputing a deposit deduction, rewritten by each tool. wor",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 730901,
+  "file": "phuryn__work-humanizer.jpg",
+  "still": "phuryn__work-humanizer.jpg"
  },
  "sgaofen/humanizer-local-model": {
   "repo": "sgaofen/humanizer-local-model",
