@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-开源的 **去 AI 味 / humanizer skill**:让 AI 写的文字、代码和界面读起来像人做的,检测 AI 腔,让 agent 守住写作风格。中英文都有。共 348 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+开源的 **去 AI 味 / humanizer skill**:让 AI 写的文字、代码和界面读起来像人做的,检测 AI 腔,让 agent 守住写作风格。中英文都有。共 350 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/anti-slop/](https://agentskillshub.top/best/anti-slop/)** · 每 8 小时刷新
 
@@ -33,9 +33,9 @@
 <td align="center" valign="top" width="33%"><b>🀄 中文去 AI 味</b><br><sub>49 个仓库</sub><br><br><sub>专门给中文去 AI 味。</sub><br><a href="#type-chinese"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><b>🧹 代码去 AI 味</b><br><sub>10 个仓库</sub><br><br><a href="https://github.com/imrangadzhiev/anti-slop"><img src="assets/previews/imrangadzhiev__anti-slop.jpg" width="260" alt="imrangadzhiev/anti-slop"></a><br><sub>清理代码和注释里的 AI 痕迹。</sub><br><a href="#type-code"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧹 代码去 AI 味</b><br><sub>11 个仓库</sub><br><br><a href="https://github.com/imrangadzhiev/anti-slop"><img src="assets/previews/imrangadzhiev__anti-slop.jpg" width="260" alt="imrangadzhiev/anti-slop"></a><br><sub>清理代码和注释里的 AI 痕迹。</sub><br><a href="#type-code"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🎨 设计去 AI 味</b><br><sub>55 个仓库</sub><br><br><a href="https://github.com/arhamhi/oxfords"><img src="assets/previews/arhamhi__oxfords.gif" width="260" alt="arhamhi/oxfords"></a><br><sub>让 AI 做的界面摆脱千篇一律的 AI 感。</sub><br><a href="#type-design"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>📏 写作规则</b><br><sub>29 个仓库</sub><br><br><a href="https://github.com/TegarTheGreat/SuperMD"><img src="assets/previews/TegarTheGreat__SuperMD.jpg" width="260" alt="TegarTheGreat/SuperMD"></a><br><sub>agent 遵守的写作规范和禁用词表。</sub><br><a href="#type-rules"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>📏 写作规则</b><br><sub>30 个仓库</sub><br><br><a href="https://github.com/TegarTheGreat/SuperMD"><img src="assets/previews/TegarTheGreat__SuperMD.jpg" width="260" alt="TegarTheGreat/SuperMD"></a><br><sub>agent 遵守的写作规范和禁用词表。</sub><br><a href="#type-rules"><b>查看列表 →</b></a></td>
 </tr>
 </table>
 
@@ -45,9 +45,9 @@
 - [✍️ 文字去 AI 味](#type-writing) (90)
 - [🔍 AI 味检测](#type-detector) (115)
 - [🀄 中文去 AI 味](#type-chinese) (49)
-- [🧹 代码去 AI 味](#type-code) (10)
+- [🧹 代码去 AI 味](#type-code) (11)
 - [🎨 设计去 AI 味](#type-design) (55)
-- [📏 写作规则](#type-rules) (29)
+- [📏 写作规则](#type-rules) (30)
 
 ## 什么样的仓库能上榜
 
@@ -170,25 +170,25 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [blader/humanizer](https://github.com/blader/humanizer) | 85.6k | 消除文本中 AI 生成痕迹的 agent skill | [SAFE](https://agentskillshub.top/skill/blader/humanizer/) |
+| [blader/humanizer](https://github.com/blader/humanizer) | 86.0k | 消除文本中 AI 生成痕迹的 agent skill | [SAFE](https://agentskillshub.top/skill/blader/humanizer/) |
 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 4.2k | De-AI 写作 skill：Agent Skills 兼容 agent，修复小说叙事架构，匹配专业文体规则，基于 StoryScope。 | [SAFE](https://agentskillshub.top/skill/Nanako0129/sepia/) |
 | [lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) | 3.3k | 开源文本人性化流水线，公开每个中间步骤。先以1.3温度进行两次LLM改写，再通过不同NMT引擎完成两次转换。提供四种可阅读、修改并本地运行的方法。 | [SAFE](https://agentskillshub.top/skill/lynote-ai/humanize-text/) |
 | [iniwap/AIWriteX](https://github.com/iniwap/AIWriteX) | 2.5k | AIWriteX：微信公众号AI工具，支持热搜舆情聚合、趋势分析、选题、文章采集、生成排版发布、配图及多平台发布；支持多账号、短视频文案、手机控制和小说连载 | [SAFE](https://agentskillshub.top/skill/iniwap/AIWriteX/) |
 | [sgaofen/humanizer-local-model](https://github.com/sgaofen/humanizer-local-model) | 1.4k | 本地模型，让 AI 文本更像人类并绕过 AI 检测器 | [SAFE](https://agentskillshub.top/skill/sgaofen/humanizer-local-model/) |
-| [harshaneel/humanize](https://github.com/harshaneel/humanize) | 688 | 静态AI文本人性化工具：两项有研究依据且不依赖特定LLM的skill，使AI写作更自然易懂。含9个调节项、50+篇同行评审文献及2024—2026年检测研究。 | [SAFE](https://agentskillshub.top/skill/harshaneel/humanize/) |
+| [harshaneel/humanize](https://github.com/harshaneel/humanize) | 690 | 静态AI文本人性化工具：两项有研究依据且不依赖特定LLM的skill，使AI写作更自然易懂。含9个调节项、50+篇同行评审文献及2024—2026年检测研究。 | [SAFE](https://agentskillshub.top/skill/harshaneel/humanize/) |
 | [adhiprib/humanizer-indonesia](https://github.com/adhiprib/humanizer-indonesia) | 517 | Membuat tulisan AI lebih luwes dan enak dibaca, bukan untuk mengelabui deteksi AI | [SAFE](https://agentskillshub.top/skill/adhiprib/humanizer-indonesia/) |
 | [DadaNanjesha/AI-Text-Humanizer-App](https://github.com/DadaNanjesha/AI-Text-Humanizer-App) | 456 | 将 AI 生成文本转换为正式、自然且学术化的写作，规避 AI 检测。 | [SAFE](https://agentskillshub.top/skill/DadaNanjesha/AI-Text-Humanizer-App/) |
 | [NulightJens/humanizer-stack](https://github.com/NulightJens/humanizer-stack) | 428 | 基于 StoryScope 研究的双遍流程：表层与结构处理，去除对外文本的 AI 写作痕迹，封装为 Claude Code Skills | [SAFE](https://agentskillshub.top/skill/NulightJens/humanizer-stack/) |
 | [devswha/patina](https://github.com/devswha/patina) | 397 | 支持韩/英/中/日文的 AI 写作去机器感工具 | [SAFE](https://agentskillshub.top/skill/devswha/patina/) |
 | [yucezerey/turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill) | 386 | 清除土耳其语文本中 AI 痕迹、翻译腔句式和 TDK 错误的 Agent Skill 与 Humanizer 包。 | [SAFE](https://agentskillshub.top/skill/yucezerey/turkish-anti-ai-skill/) |
 | [rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) | 280 | 开源 AI 文本改写工具，支持16+语言、35个提供商、4级改写、6种风格、9种用途、13种语气和多轮 ninja mode；无需登录，面向学生和写作者。 | [SAFE](https://agentskillshub.top/skill/rudra496/StealthHumanizer/) |
-| [sergebulaev/x-skills](https://github.com/sergebulaev/x-skills) | 249 | Claude Code/Codex的X skill：写推文、串文、回复，去AI痕迹并经Publora发布；开源MIT；Creative Content Cra… | [SAFE](https://agentskillshub.top/skill/sergebulaev/x-skills/) |
-| [MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) | 215 | AI输出拟人，去AI腔，保代码/URL/标题；Claude Code、Cursor、Windsurf、Codex、Cline、Copilot、Gemini插件 | [SAFE](https://agentskillshub.top/skill/MohamedAbdallah-14/unslop/) |
+| [sergebulaev/x-skills](https://github.com/sergebulaev/x-skills) | 253 | Claude Code/Codex的X skill：写推文、串文、回复，去AI痕迹并经Publora发布；开源MIT；Creative Content Cra… | [SAFE](https://agentskillshub.top/skill/sergebulaev/x-skills/) |
+| [MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) | 217 | AI输出拟人，去AI腔，保代码/URL/标题；Claude Code、Cursor、Windsurf、Codex、Cline、Copilot、Gemini插件 | [SAFE](https://agentskillshub.top/skill/MohamedAbdallah-14/unslop/) |
 | [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer) | 161 | 工作写作人性化工具：去除 AI 语气，不改变文本含义或承诺。Agent Skill + 证据：盲评、人工核查含义变化、Pangram。 | [SAFE](https://agentskillshub.top/skill/phuryn/work-humanizer/) |
 | [anhnx000/viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) | 151 | 越南语人化工具：Claude Code skill让ChatGPT/Claude文章更自然，去除翻译腔、公文腔和机器人话术，附0-100扫描器和数据核验工具。 | [SAFE](https://agentskillshub.top/skill/anhnx000/viet-nhu-nguoi/) |
 | [weijt606/anti-vibe-writing](https://github.com/weijt606/anti-vibe-writing) | 150 | 让 AI 写作更像人，支持 English 和中文。Claude Code、Codex 等 agent skill，去除模板腔、顾问话术、Markdown 杂… | [SAFE](https://agentskillshub.top/skill/weijt606/anti-vibe-writing/) |
-| [jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode) | 138 | Open-source AI humanizer and writing-style LoRA trainer (pre-RLHF Qwen3.5-9B-Base, 8GB GPU llama.cpp + MCP) for Claude, ChatGPT & Codex. Passes Pangr… | [SAFE](https://agentskillshub.top/skill/jordan-gibbs/prosode/) |
-| [ksanyok/TextHumanize](https://github.com/ksanyok/TextHumanize) | 128 | 将 AI 生成的文本转换为自然的人类风格内容；支持离线运行、25种语言和零依赖；PHANTOM™、ASH™；Python/PHP/TypeScript | [SAFE](https://agentskillshub.top/skill/ksanyok/TextHumanize/) |
+| [jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode) | 142 | Open-source AI humanizer and writing-style LoRA trainer (pre-RLHF Qwen3.5-9B-Base, 8GB GPU llama.cpp + MCP) for Claude, ChatGPT & Codex. Passes Pangr… | [SAFE](https://agentskillshub.top/skill/jordan-gibbs/prosode/) |
+| [ksanyok/TextHumanize](https://github.com/ksanyok/TextHumanize) | 129 | 将 AI 生成的文本转换为自然的人类风格内容；支持离线运行、25种语言和零依赖；PHANTOM™、ASH™；Python/PHP/TypeScript | [SAFE](https://agentskillshub.top/skill/ksanyok/TextHumanize/) |
 | [ehmo/slopkit](https://github.com/ehmo/slopkit) | 119 | AI agent 的反低质内容 skills：slopbeth 清理已发布文案，slopgent 清理对话。 | [SAFE](https://agentskillshub.top/skill/ehmo/slopkit/) |
 | [bushrabeg/turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer) | 110 | 去除土耳其语文本中 AI 写作痕迹的 Claude skill，使其更自然。 | [SAFE](https://agentskillshub.top/skill/bushrabeg/turkce-humanizer/) |
 | [carlosafjr-dev/humanizer-br](https://github.com/carlosafjr-dev/humanizer-br) | 103 | 用于 Claude Code 的 skill，分析并重写文本，去除 AI 生成痕迹，使表达更自然、清晰、流畅。 | [SAFE](https://agentskillshub.top/skill/carlosafjr-dev/humanizer-br/) |
@@ -196,22 +196,22 @@
 | [IsaacEryn/humanizer-ko](https://github.com/IsaacEryn/humanizer-ko) | 85 | 한국어 텍스트에서 AI 생성 글의 티를 제거하는 Claude Code 에이전트 스킬. ChatGPT 문체, 이중 피동, 번역투, 문체 혼용 등 33개 패턴 탐지. Korean adaptation of the humanizer agent skill. | [SAFE](https://agentskillshub.top/skill/IsaacEryn/humanizer-ko/) |
 | [lguz/humanize-writing-skill](https://github.com/lguz/humanize-writing-skill) | 81 | 将 AI 文本改得更像人写。三轮编辑：36+ 个禁用词、10 种结构模式、质量清单。支持 Claude、ChatGPT、Gemini、Cursor、Winds… | [SAFE](https://agentskillshub.top/skill/lguz/humanize-writing-skill/) |
 | [Wenzhi-Ding/wenzhi-plugins](https://github.com/Wenzhi-Ding/wenzhi-plugins) | 78 | coding agent 行为插件：humanize 注入「说人话」规则，skill-stats 统计技能触发和来源。 | [SAFE](https://agentskillshub.top/skill/Wenzhi-Ding/wenzhi-plugins/) |
-| [IT-Shelter-Labs/Shelter-Humanizer](https://github.com/IT-Shelter-Labs/Shelter-Humanizer) | 70 | AI-assisted text editor for Windows with local LLM support, text rewriting, style improvement and Unicode cleanup. | [SAFE](https://agentskillshub.top/skill/IT-Shelter-Labs/Shelter-Humanizer/) |
-| [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | 69 | 将文本改写为印尼网友用语的 AI skill，用于社媒及 TikTok 评论，衍生自 humanizer-indonesia，支持 Claude 等 AI。 | [SAFE](https://agentskillshub.top/skill/dipqi/warganetizer/) |
+| [IT-Shelter-Labs/Shelter-Humanizer](https://github.com/IT-Shelter-Labs/Shelter-Humanizer) | 72 | AI-assisted text editor for Windows with local LLM support, text rewriting, style improvement and Unicode cleanup. | [SAFE](https://agentskillshub.top/skill/IT-Shelter-Labs/Shelter-Humanizer/) |
+| [dipqi/warganetizer](https://github.com/dipqi/warganetizer) | 71 | 将文本改写为印尼网友用语的 AI skill，用于社媒及 TikTok 评论，衍生自 humanizer-indonesia，支持 Claude 等 AI。 | [SAFE](https://agentskillshub.top/skill/dipqi/warganetizer/) |
+| [DeaglePC/poteto-distilled](https://github.com/DeaglePC/poteto-distilled) | 70 | 灵感来自 Lauren Tan (@poteto / 土豆姐) 的 AI 提示词、X 风格与反水文写作 skill 及每日自我进化 Orca Bot 蓝图。 | [SAFE](https://agentskillshub.top/skill/DeaglePC/poteto-distilled/) |
 | [forjd/better-writing](https://github.com/forjd/better-writing) | 68 | 让文字清晰、具体、自然的 agent skill | [CAUTION](https://agentskillshub.top/skill/forjd/better-writing/) |
 | [sanjaysah101/humanize-ai](https://github.com/sanjaysah101/humanize-ai) | 64 | 利用自然语言处理技术和数学模型，将 AI 生成文本转换为自然内容的系统。 | [SAFE](https://agentskillshub.top/skill/sanjaysah101/humanize-ai/) |
 | [alchaincyf/tramstop-skill](https://github.com/alchaincyf/tramstop-skill) | 62 | 电车站.skill：去除AI味的skill，四层模型+真实素材，基于四版本盲测 | [SAFE](https://agentskillshub.top/skill/alchaincyf/tramstop-skill/) |
 | [thevseprod/humanizer-ru](https://github.com/thevseprod/humanizer-ru) | 61 | 让 AI 文本更像人类：规则 + Claude Code skill，适用于俄语和英语。 | [SAFE](https://agentskillshub.top/skill/thevseprod/humanizer-ru/) |
 | [zhouying20/HMGC](https://github.com/zhouying20/HMGC) | 60 | COLING'24 使机器生成内容更像人类：通过对抗攻击规避 AI 文本检测 | [SAFE](https://agentskillshub.top/skill/zhouying20/HMGC/) |
-| [DeaglePC/poteto-distilled](https://github.com/DeaglePC/poteto-distilled) | 59 | 灵感来自 Lauren Tan (@poteto / 土豆姐) 的 AI 提示词、X 风格与反水文写作 skill 及每日自我进化 Orca Bot 蓝图。 | [SAFE](https://agentskillshub.top/skill/DeaglePC/poteto-distilled/) |
 | [chengez/Adversarial-Paraphrasing](https://github.com/chengez/Adversarial-Paraphrasing) | 56 | [NeurIPS 2025]《对抗性改写：使 AI 生成文本人性化的通用攻击》实现 | [SAFE](https://agentskillshub.top/skill/chengez/Adversarial-Paraphrasing/) |
 | [ZAYUVALYA/AI-Text-Humanizer](https://github.com/ZAYUVALYA/AI-Text-Humanizer) | 51 | ZAYUVALYA - AI Humanizer 用于改写 AI 生成文本，使其更自然并降低被 AI 内容检测器识别的概率，专注于上下文感知改写。 | [SAFE](https://agentskillshub.top/skill/ZAYUVALYA/AI-Text-Humanizer/) |
 | [andyluu98/vn-humanize](https://github.com/andyluu98/vn-humanize) | 51 | 改写越南语文本以减少AI腔并保留原内容的Skill（基于blader/humanizer开发） | [SAFE](https://agentskillshub.top/skill/andyluu98/vn-humanize/) |
 | [glaforge/deslopify](https://github.com/glaforge/deslopify) | 49 | 让文本更真实、自然，避免 AI 套话的 Gemini CLI skill | [SAFE](https://agentskillshub.top/skill/glaforge/deslopify/) |
-| [ferr079/humanizer-fr](https://github.com/ferr079/humanizer-fr) | 44 | Claude Code skill humanizer 的法语分支（blader/humanizer，MIT）——33种适合法语的AI写作模式 | [SAFE](https://agentskillshub.top/skill/ferr079/humanizer-fr/) |
-| [hjongc/humanizer-kr](https://github.com/hjongc/humanizer-kr) | 36 | 让带有 AI 痕迹的韩语更像人话、符合语境的 Codex·Claude Code skill | [SAFE](https://agentskillshub.top/skill/hjongc/humanizer-kr/) |
+| [ferr079/humanizer-fr](https://github.com/ferr079/humanizer-fr) | 45 | Claude Code skill humanizer 的法语分支（blader/humanizer，MIT）——33种适合法语的AI写作模式 | [SAFE](https://agentskillshub.top/skill/ferr079/humanizer-fr/) |
+| [hjongc/humanizer-kr](https://github.com/hjongc/humanizer-kr) | 37 | 让带有 AI 痕迹的韩语更像人话、符合语境的 Codex·Claude Code skill | [SAFE](https://agentskillshub.top/skill/hjongc/humanizer-kr/) |
+| [DevVettel/turkish-humanizer](https://github.com/DevVettel/turkish-humanizer) | 34 | 去除土耳其语文本中的 AI 写作模式，同时保留含义、数字和术语，适用于 Claude、ChatGPT、Gemini 等 LLM | [SAFE](https://agentskillshub.top/skill/DevVettel/turkish-humanizer/) |
 | [CBIhalsen/text-rewriter](https://github.com/CBIhalsen/text-rewriter) | 31 | 开源 Python 项目，通过词句处理、词性标注、同义词替换和格式优化，让 AI 文本更自然易读。 | [SAFE](https://agentskillshub.top/skill/CBIhalsen/text-rewriter/) |
-| [DevVettel/turkish-humanizer](https://github.com/DevVettel/turkish-humanizer) | 31 | 去除土耳其语文本中的 AI 写作模式，同时保留含义、数字和术语，适用于 Claude、ChatGPT、Gemini 等 LLM | [SAFE](https://agentskillshub.top/skill/DevVettel/turkish-humanizer/) |
 | [bejek/humanizer-czech](https://github.com/bejek/humanizer-czech) | 31 | 捷克语AI文本人性化工具，检测并改写27种捷克语AI写作模式，支持改写、自检、4种风格及Claude Code、ChatGPT、Gemini和其他LLM。 | [SAFE](https://agentskillshub.top/skill/bejek/humanizer-czech/) |
 | [MADEVAL/humanizer-ua](https://github.com/MADEVAL/humanizer-ua) | 30 | 乌克兰语文本编辑：去除 AI 痕迹、官僚文风、混杂语和直译腔，保留原意与作者声音。63 个标记，30 条禁用规则，无依赖扫描器。 | [SAFE](https://agentskillshub.top/skill/MADEVAL/humanizer-ua/) |
 | [durmazoguzhan/turkish-humanify](https://github.com/durmazoguzhan/turkish-humanify) | 28 | 面向 Claude 和 Claude Code 的土耳其语 humanizer skill，保留技术术语 | [SAFE](https://agentskillshub.top/skill/durmazoguzhan/turkish-humanify/) |
@@ -221,13 +221,13 @@
 | [dotoridot/korean-humanizer](https://github.com/dotoridot/korean-humanizer) | 21 | 用于去除生成文本常见 AI 痕迹的韩语 humanizer 提示词与 skill | [SAFE](https://agentskillshub.top/skill/dotoridot/korean-humanizer/) |
 | [onesoira/humanizer-bahasa-indonesia](https://github.com/onesoira/humanizer-bahasa-indonesia) | 19 | 用于 Claude Code 和 Codex CLI 的 skill，润色印尼语文本，使其自然清晰并保留原意和作者语气。 | [SAFE](https://agentskillshub.top/skill/onesoira/humanizer-bahasa-indonesia/) |
 | [yyx20202020/natural-writing-skill](https://github.com/yyx20202020/natural-writing-skill) | 19 | 中英文自然写作与去AI味 skill，支持事实保护、文风校准、场景路由和可审查提示词。 | [SAFE](https://agentskillshub.top/skill/yyx20202020/natural-writing-skill/) |
+| [aeopress/writing-skills.TW](https://github.com/aeopress/writing-skills.TW) | 18 | Claude Code 繁体中文写作skill：humanizer-tw+good-writing-zh+fable-econ/fable-explore | [SAFE](https://agentskillshub.top/skill/aeopress/writing-skills.TW/) |
 | [pielas-activy/humanizer-pl](https://github.com/pielas-activy/humanizer-pl) | 18 | 双语（PL+EN）humanizer/de-slop skill，基于 blader/humanizer，加入波兰语自然度层，测试 Bielik 是否适合审校… | [SAFE](https://agentskillshub.top/skill/pielas-activy/humanizer-pl/) |
-| [aeopress/writing-skills.TW](https://github.com/aeopress/writing-skills.TW) | 17 | Claude Code 繁体中文写作skill：humanizer-tw+good-writing-zh+fable-econ/fable-explore | [SAFE](https://agentskillshub.top/skill/aeopress/writing-skills.TW/) |
+| [nordefors-max/claude-humanizer-svenska](https://github.com/nordefors-max/claude-humanizer-svenska) | 16 | 去除瑞典专业文本中AI写作模式的Claude skill，涵盖16类模式，适配北欧专业文风。 | [SAFE](https://agentskillshub.top/skill/nordefors-max/claude-humanizer-svenska/) |
 | [vibeeval/deslop](https://github.com/vibeeval/deslop) | 16 | 两遍式AI文本拟人化与去套话agent skill，含5个确定性Python校验关卡，适用于Claude Code、Codex、Hermes和Cursor。 | [SAFE](https://agentskillshub.top/skill/vibeeval/deslop/) |
 | [walterwritesai/walter-skills](https://github.com/walterwritesai/walter-skills) | 16 | Claude SEO skills：AI humanizer、AI detection bypass、关键词、QC、本地SEO、程序化SEO、内容改写；MIT… | [SAFE](https://agentskillshub.top/skill/walterwritesai/walter-skills/) |
 | [OthmanAdi/humanizer-semitic](https://github.com/OthmanAdi/humanizer-semitic) | 15 | 适用于阿拉伯语（现代标准语、埃及方言、黎凡特方言）和希伯来语的 AI 文本人性化 skill | [SAFE](https://agentskillshub.top/skill/OthmanAdi/humanizer-semitic/) |
 | [msdanyg/humanize-pro](https://github.com/msdanyg/humanize-pro) | 15 | Claude skill：清除各类 AI 痕迹，按渠道重写文本，并从你的修改中学习语气。双重自检，严格不编造。 | [SAFE](https://agentskillshub.top/skill/msdanyg/humanize-pro/) |
-| [nordefors-max/claude-humanizer-svenska](https://github.com/nordefors-max/claude-humanizer-svenska) | 15 | 去除瑞典专业文本中AI写作模式的Claude skill，涵盖16类模式，适配北欧专业文风。 | [SAFE](https://agentskillshub.top/skill/nordefors-max/claude-humanizer-svenska/) |
 | [odinfree/stop-slop-refined](https://github.com/odinfree/stop-slop-refined) | 15 | 用于去除文本中常见 AI 模式的公开写作 skill。 | [SAFE](https://agentskillshub.top/skill/odinfree/stop-slop-refined/) |
 | [LeahLiang/humanizer](https://github.com/LeahLiang/humanizer) | 14 | 降低AI率改写Skill，支持知网、维普、Turnitin等平台，中英文适用，保持准确、易读和学术规范。https://ushallpass.ai/ | [SAFE](https://agentskillshub.top/skill/LeahLiang/humanizer/) |
 | [antonio0720/writing-intelligence](https://github.com/antonio0720/writing-intelligence) | 14 | 免费本地编辑器，无需账号，可改写生硬草稿、精准控字数、锁定名称数字与引语并预览修改，含 4 个用于资助申请、演讲与小说等的 Claude skill。 | [SAFE](https://agentskillshub.top/skill/antonio0720/writing-intelligence/) |
@@ -279,22 +279,22 @@
 | [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) | 6.9k | 用于拒绝缺乏依据的 TypeScript 和 JavaScript 写法的 Oxlint 规则 | [SAFE](https://agentskillshub.top/skill/dmmulroy/anti-slop/) |
 | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | 5.1k | 11个 Claude skill：管理 LinkedIn 账号，按21个开头公式发帖、评论和回复，评估资料、制定周计划，并在发布前去除AI痕迹和评分草稿。 | [SAFE](https://agentskillshub.top/skill/Jakeschincariol/linkedin-agent-skill/) |
 | [theclaymethod/unslop](https://github.com/theclaymethod/unslop) | 1.4k | 去除写作中 AI 痕迹的 agent skill | [SAFE](https://agentskillshub.top/skill/theclaymethod/unslop/) |
-| [peakoss/anti-slop](https://github.com/peakoss/anti-slop) | 907 | 检测并自动关闭低质量和 AI 垃圾 PR 的 GitHub Action | [SAFE](https://agentskillshub.top/skill/peakoss/anti-slop/) |
-| [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) | 732 | humanizer-ru：为 AI agent 编辑俄语文本，去除官样话和模板化表达，核查含义与事实。含 67 项特征、21 条禁用规则、扫描器、CLI、MC… | [SAFE](https://agentskillshub.top/skill/ilyautov/humanizer-ru/) |
-| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 642 | 适用于各媒介的去AI味与拟人化 skill，支持英语、印尼语和中文（测试版）。检测机器痕迹，保留事实与语气，无需前沿模型。 | [SAFE](https://agentskillshub.top/skill/farrashaykar/not-just-x/) |
+| [peakoss/anti-slop](https://github.com/peakoss/anti-slop) | 906 | 检测并自动关闭低质量和 AI 垃圾 PR 的 GitHub Action | [SAFE](https://agentskillshub.top/skill/peakoss/anti-slop/) |
+| [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) | 737 | humanizer-ru：为 AI agent 编辑俄语文本，去除官样话和模板化表达，核查含义与事实。含 67 项特征、21 条禁用规则、扫描器、CLI、MC… | [SAFE](https://agentskillshub.top/skill/ilyautov/humanizer-ru/) |
+| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 662 | 适用于各媒介的去AI味与拟人化 skill，支持英语、印尼语和中文（测试版）。检测机器痕迹，保留事实与语气，无需前沿模型。 | [SAFE](https://agentskillshub.top/skill/farrashaykar/not-just-x/) |
 | [seyedehsanhadi/sloptrim](https://github.com/seyedehsanhadi/sloptrim) | 462 | 本地 AI 写作模式检测器，为 agent 保存的每个文章文件评分。仅用 Python 标准库，无网络、无模型。 | [SAFE](https://agentskillshub.top/skill/seyedehsanhadi/sloptrim/) |
-| [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) | 359 | 开源 AI 文本与 ChatGPT 检测器：23 个引擎，统一校准评分，数值均经测量。支持 CLI、MCP server 和 GitHub Action，可自… | [SAFE](https://agentskillshub.top/skill/pablocaeg/sloptotal/) |
-| [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) | 354 | 开源 AI 写作人性化处理工具和检测器，支持 55 种模式、5 种语气及 0–100 AI 痕迹评分，数据不离开本机。 | [SAFE](https://agentskillshub.top/skill/Aboudjem/humanizer-skill/) |
+| [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) | 366 | 开源 AI 文本与 ChatGPT 检测器：23 个引擎，统一校准评分，数值均经测量。支持 CLI、MCP server 和 GitHub Action，可自… | [SAFE](https://agentskillshub.top/skill/pablocaeg/sloptotal/) |
+| [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) | 356 | 开源 AI 写作人性化处理工具和检测器，支持 55 种模式、5 种语气及 0–100 AI 痕迹评分，数据不离开本机。 | [SAFE](https://agentskillshub.top/skill/Aboudjem/humanizer-skill/) |
 | [talkstream/ru-text](https://github.com/talkstream/ru-text) | 331 | AI代理的俄语文本质量：清理低质内容、排版、信息风格、编辑规范、UX写作和商务通信。文本评分0–10分。 | [SAFE](https://agentskillshub.top/skill/talkstream/ru-text/) |
 | [smixs/humanizer-ru](https://github.com/smixs/humanizer-ru) | 271 | Claude Code、Codex、OpenClaw、Hermes 的 skill：去除俄语文本中的37种AI生成特征，检测是否由神经网络撰写 | [SAFE](https://agentskillshub.top/skill/smixs/humanizer-ru/) |
-| [marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de) | 258 | Claude Code 与 Codex 的德语文本润色工具。修改 AI 套话，保留写作风格，并忠实检查 72 种德语模式。 | [SAFE](https://agentskillshub.top/skill/marmbiz/humanizer-de/) |
+| [marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de) | 260 | Claude Code 与 Codex 的德语文本润色工具。修改 AI 套话，保留写作风格，并忠实检查 72 种德语模式。 | [SAFE](https://agentskillshub.top/skill/marmbiz/humanizer-de/) |
 | [Heyosseus/sloppy](https://github.com/Heyosseus/sloppy) | 245 | PHP AI agent债务分析：26规则、Claude Code hooks、git-diff、Rector/Pint、Pest、MCP；本地、确定性、无L… | [SAFE](https://agentskillshub.top/skill/Heyosseus/sloppy/) |
 | [lynote-ai/humanize-text-skill](https://github.com/lynote-ai/humanize-text-skill) | 244 | 在线将 AI 文本改写得更像人工撰写 | [SAFE](https://agentskillshub.top/skill/lynote-ai/humanize-text-skill/) |
-| [manavmishra/ZeroSlop](https://github.com/manavmishra/ZeroSlop) | 209 | 开源 skill：发现并移除写作中的 AI 垃圾内容 | [SAFE](https://agentskillshub.top/skill/manavmishra/ZeroSlop/) |
+| [manavmishra/ZeroSlop](https://github.com/manavmishra/ZeroSlop) | 210 | 开源 skill：发现并移除写作中的 AI 垃圾内容 | [SAFE](https://agentskillshub.top/skill/manavmishra/ZeroSlop/) |
 | [Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) | 193 | 可验证的俄文文本聊天粘贴清理 | [SAFE](https://agentskillshub.top/skill/Vladimir-Human/humanizer-ru/) |
 | [eric-tramel/slop-guard](https://github.com/eric-tramel/slop-guard) | 175 | 通过低质内容评分遏制低质内容 | [SAFE](https://agentskillshub.top/skill/eric-tramel/slop-guard/) |
 | [crabin/paper-humanizer-skill](https://github.com/crabin/paper-humanizer-skill) | 164 | 中英文学术文本润色与人性化 skill，减少 AI 痕迹，保持事实准确。 | [SAFE](https://agentskillshub.top/skill/crabin/paper-humanizer-skill/) |
-| [tbhb/vale-ai-tells](https://github.com/tbhb/vale-ai-tells) | 162 | vale-ai-tells 是用于检查 AI 写作痕迹的 Vale 风格包。 | [SAFE](https://agentskillshub.top/skill/tbhb/vale-ai-tells/) |
+| [tbhb/vale-ai-tells](https://github.com/tbhb/vale-ai-tells) | 163 | vale-ai-tells 是用于检查 AI 写作痕迹的 Vale 风格包。 | [SAFE](https://agentskillshub.top/skill/tbhb/vale-ai-tells/) |
 | [flamehaven01/AI-SLOP-Detector](https://github.com/flamehaven01/AI-SLOP-Detector) | 139 | 停止发布 AI 垃圾代码。检测 AI 生成代码中的空函数、虚假文档和夸大注释。 | [SAFE](https://agentskillshub.top/skill/flamehaven01/AI-SLOP-Detector/) |
 | [roedyrustam/osmium](https://github.com/roedyrustam/osmium) | 137 | Antigravity、Cursor、Claude Code、Windsurf和Codex的确定性AI工程护栏、30个可执行验证器、AST检查与懒加载MCP服务 | [SAFE](https://agentskillshub.top/skill/roedyrustam/osmium/) |
 | [brandonwise/humanizer](https://github.com/brandonwise/humanizer) | 136 | 检测并去除 AI 写作痕迹、让文本更自然的 OpenClaw skill，依据 Wikipedia《Signs of AI Writing》。 | [SAFE](https://agentskillshub.top/skill/brandonwise/humanizer/) |
@@ -303,32 +303,32 @@
 | [misbahsy/anti-ai-slop](https://github.com/misbahsy/anti-ai-slop) | 113 | 用于检查并去除 AI 垃圾内容的 agent skill，可与 Codex、Claude Code 等 AI 工具配合使用。 | [SAFE](https://agentskillshub.top/skill/misbahsy/anti-ai-slop/) |
 | [Nopon-Knowledge/huawei-cup-modeling-skill](https://github.com/Nopon-Knowledge/huawei-cup-modeling-skill) | 112 | Codex Skill：面向华为杯的论文AI痕迹诊断、改写、图表优化、规则核验与提交审计，保留事实和引文 | [SAFE](https://agentskillshub.top/skill/Nopon-Knowledge/huawei-cup-modeling-skill/) |
 | [DadaNanjesha/AI-content-detector-Humanizer](https://github.com/DadaNanjesha/AI-content-detector-Humanizer) | 102 | 检测 PDF 文档中的 AI 生成内容，并将 AI 文本改写得更自然。基于 Streamlit、spaCy 和 Hugging Face transforme… | [SAFE](https://agentskillshub.top/skill/DadaNanjesha/AI-content-detector-Humanizer/) |
+| [illien-dev/quiron](https://github.com/illien-dev/quiron) | 99 | 面向 Claude Code、Codex 和 Cursor 的 AI 拟人化 skill，去除 AI 劣质内容和写作痕迹，并对照人类基准评估改写效果。 | [SAFE](https://agentskillshub.top/skill/illien-dev/quiron/) |
 | [distil-labs/distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) | 98 | 在浏览器本地检测 AI 生成的文本 | [SAFE](https://agentskillshub.top/skill/distil-labs/distil-ai-slop-detector/) |
-| [illien-dev/quiron](https://github.com/illien-dev/quiron) | 98 | 面向 Claude Code、Codex 和 Cursor 的 AI 拟人化 skill，去除 AI 劣质内容和写作痕迹，并对照人类基准评估改写效果。 | [SAFE](https://agentskillshub.top/skill/illien-dev/quiron/) |
+| [qin1473692580-ux/oh-story-claudecode](https://github.com/qin1473692580-ux/oh-story-claudecode) | 94 | 网文/小说写作 skill 包，涵盖长短篇扫榜、拆文、写作、去AI味和封面图制作 | [SAFE](https://agentskillshub.top/skill/qin1473692580-ux/oh-story-claudecode/) |
 | [pedrojaques99/visant-skills-public](https://github.com/pedrojaques99/visant-skills-public) | 93 | Visant 的 Claude Code skills：反低质 UI 审计、动效、前端、文案，含可执行检测器。 | [SAFE](https://agentskillshub.top/skill/pedrojaques99/visant-skills-public/) |
-| [qin1473692580-ux/oh-story-claudecode](https://github.com/qin1473692580-ux/oh-story-claudecode) | 93 | 网文/小说写作 skill 包，涵盖长短篇扫榜、拆文、写作、去AI味和封面图制作 | [SAFE](https://agentskillshub.top/skill/qin1473692580-ux/oh-story-claudecode/) |
 | [rsionnach/sloppylint](https://github.com/rsionnach/sloppylint) | 93 | Python AI 代码检测器：发现代码库中的过度设计、幻觉和死代码 | [SAFE](https://agentskillshub.top/skill/rsionnach/sloppylint/) |
 | [leeandev/stop-slop-ko](https://github.com/leeandev/stop-slop-ko) | 92 | 한국어 문서에서 AI 티 걷어내기 \| Korean version of stop-slop for Claude Code (skills + docx/pptx/xlsx scanner) | [SAFE](https://agentskillshub.top/skill/leeandev/stop-slop-ko/) |
 | [airlock-hq/airlock](https://github.com/airlock-hq/airlock) | 87 | Airlock 将每次 git push 转为无垃圾内容的 PR。 | [SAFE](https://agentskillshub.top/skill/airlock-hq/airlock/) |
 | [Nimblesite/Deslop](https://github.com/Nimblesite/Deslop) | 82 | Deslop Live 在 IDE 中分析重复代码，提供内联警告、问题视图和实时查询通道。 | [SAFE](https://agentskillshub.top/skill/Nimblesite/Deslop/) |
 | [ormeilu/avoid-ai-writing-russian](https://github.com/ormeilu/avoid-ai-writing-russian) | 82 | agent skill 与 Python/uv CLI：去除俄语 AI 腔，校验改写保真度并按报告校准分段查重评分，avoid-ai-writing 俄语版。 | [SAFE](https://agentskillshub.top/skill/ormeilu/avoid-ai-writing-russian/) |
 | [AgriciDaniel/anti-slop](https://github.com/AgriciDaniel/anti-slop) | 80 | 发现并修复 AI 辅助文章、代码、文档和 agent 输出的实质缺陷。报告缺陷，不判定作者身份。用结构化测试代替模型判断，因 LLM 评审与人工低质标签的一致… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/anti-slop/) |
-| [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) | 77 | DSH 小说锻炉：将AI写作通病转为代码约束：事实账本、上下文包、阶段门禁、零费用去AI味扫描、确定性审计、提案式修订。 | [SAFE](https://agentskillshub.top/skill/huangziyuan-general/dsh-novel-forge/) |
-| [etodanik/deslop](https://github.com/etodanik/deslop) | 70 | 用心理语言学清理 agent 的粗糙文案 | [SAFE](https://agentskillshub.top/skill/etodanik/deslop/) |
+| [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) | 78 | DSH 小说锻炉：将AI写作通病转为代码约束：事实账本、上下文包、阶段门禁、零费用去AI味扫描、确定性审计、提案式修订。 | [SAFE](https://agentskillshub.top/skill/huangziyuan-general/dsh-novel-forge/) |
+| [etodanik/deslop](https://github.com/etodanik/deslop) | 71 | 用心理语言学清理 agent 的粗糙文案 | [SAFE](https://agentskillshub.top/skill/etodanik/deslop/) |
 | [Text2Go/ai-humanizer-mcp-server](https://github.com/Text2Go/ai-humanizer-mcp-server) | 66 | 帮助改进 AI 生成内容，使其更自然。具备 AI 检测和文本增强功能。 | [SAFE](https://agentskillshub.top/skill/Text2Go/ai-humanizer-mcp-server/) |
 | [stephenlzc/humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) | 65 | 中文MBA论文AI写作痕迹检测与去除工具 | [SAFE](https://agentskillshub.top/skill/stephenlzc/humanize-mba-text-skill/) |
 | [humanizerai/agent-skills](https://github.com/humanizerai/agent-skills) | 63 | HumanizerAI：用于 Claude Code 和 Codex 的 agent skill，AI 检测与文本去 AI 化 | [SAFE](https://agentskillshub.top/skill/humanizerai/agent-skills/) |
 | [gouwsxander/slop-detector](https://github.com/gouwsxander/slop-detector) | 62 | AI 写作检测器的端到端实现 | [SAFE](https://agentskillshub.top/skill/gouwsxander/slop-detector/) |
 | [millionco/deslop-js](https://github.com/millionco/deslop-js) | 61 | 清理 JavaScript 代码 | [SAFE](https://agentskillshub.top/skill/millionco/deslop-js/) |
 | [apurvrdx1/tagore](https://github.com/apurvrdx1/tagore) | 59 | 让 AI 文本更像人写。29种模式+8条规则+8维评分，支持 Claude Code、OpenCode、Copilot CLI、Codex、Gemini、Go… | [SAFE](https://agentskillshub.top/skill/apurvrdx1/tagore/) |
-| [pedrambuilds/linkedin-agent-skill](https://github.com/pedrambuilds/linkedin-agent-skill) | 55 | 11 个协助你运营 LinkedIn 的 Claude skill，以及可消除 AI 痕迹并为每篇草稿评分的润色工具，未经你同意不会发布。 | [SAFE](https://agentskillshub.top/skill/pedrambuilds/linkedin-agent-skill/) |
+| [pedrambuilds/linkedin-agent-skill](https://github.com/pedrambuilds/linkedin-agent-skill) | 58 | 11 个协助你运营 LinkedIn 的 Claude skill，以及可消除 AI 痕迹并为每篇草稿评分的润色工具，未经你同意不会发布。 | [SAFE](https://agentskillshub.top/skill/pedrambuilds/linkedin-agent-skill/) |
 | [dabit3/deslop](https://github.com/dabit3/deslop) | 39 | 检测并移除分支中的 AI 生成代码模式（slop） | [SAFE](https://agentskillshub.top/skill/dabit3/deslop/) |
 | [momo2young/humanize-academic-writing](https://github.com/momo2young/humanize-academic-writing) | 39 | 面向社科学者的 Cursor skill（支持 Claude），将 AI 生成的学术文本转为自然学术写作 | [SAFE](https://agentskillshub.top/skill/momo2young/humanize-academic-writing/) |
 | [mmartoccia/grain](https://github.com/mmartoccia/grain) | 34 | 面向 AI 辅助代码库的低质代码检查器 | [SAFE](https://agentskillshub.top/skill/mmartoccia/grain/) |
 | [vstorm-co/content-skills](https://github.com/vstorm-co/content-skills) | 29 | 内容工作室 skill 包，支持博客、社交媒体、幻灯片、视频和信息图；遵循品牌规范，内置反低质机制。支持 Claude Code、Codex 和 AGENTS… | [SAFE](https://agentskillshub.top/skill/vstorm-co/content-skills/) |
 | [walidboulanouar/anti-ai-slop](https://github.com/walidboulanouar/anti-ai-slop) | 28 | 检测并移除 AI 套话词和长破折号的 CLI | [SAFE](https://agentskillshub.top/skill/walidboulanouar/anti-ai-slop/) |
+| [scale-venture-partners/windbag](https://github.com/scale-venture-partners/windbag) | 27 | 反垃圾代码检查器：捕获描述变更历史而非当前约束的注释（Python/JS/TS/Terraform） | [SAFE](https://agentskillshub.top/skill/scale-venture-partners/windbag/) |
 | [drunkrhin0/antislop](https://github.com/drunkrhin0/antislop) | 26 | 用低质内容对抗低质内容，清除 AI 低质内容。 | [SAFE](https://agentskillshub.top/skill/drunkrhin0/antislop/) |
-| [scale-venture-partners/windbag](https://github.com/scale-venture-partners/windbag) | 26 | 反垃圾代码检查器：捕获描述变更历史而非当前约束的注释（Python/JS/TS/Terraform） | [SAFE](https://agentskillshub.top/skill/scale-venture-partners/windbag/) |
 | [zkrun/academic-humanizer-zh](https://github.com/zkrun/academic-humanizer-zh) | 26 | 检测中文学术写作的 AI 痕迹率（S1–S7 可解释打分），在不动事实/数据/引用的前提下降低它。Claude Code skill + 可独立运行的 Python 打分器。 | [SAFE](https://agentskillshub.top/skill/zkrun/academic-humanizer-zh/) |
 | [adamdunkels/deslop-text](https://github.com/adamdunkels/deslop-text) | 25 | 消除30种 AI 写作痕迹的 Claude skill | [SAFE](https://agentskillshub.top/skill/adamdunkels/deslop-text/) |
 | [badmuriss/unslop](https://github.com/badmuriss/unslop) | 24 | Strip AI writing tells at two layers: surface (Wikipedia Signs of AI writing) + narrative (StoryScope, arXiv:2604.03136). A model-agnostic LLM skill. | [SAFE](https://agentskillshub.top/skill/badmuriss/unslop/) |
@@ -354,12 +354,12 @@
 | [beavis07/slop-detector](https://github.com/beavis07/slop-detector) | 11 | 用于检测 AI Slop 的 AI Slop | [SAFE](https://agentskillshub.top/skill/beavis07/slop-detector/) |
 | [cm2435/slopcop](https://github.com/cm2435/slopcop) | 11 | 用于发现 LLM 生成反模式的快速 Python linter，使用 Rust 编写，基于 tree-sitter。 | [SAFE](https://agentskillshub.top/skill/cm2435/slopcop/) |
 | [theserverlessdev/wsc](https://github.com/theserverlessdev/wsc) | 11 | 散文校对器和AI套话检测器：识别模糊措辞、被动语态、模棱两可表达及190多项有研究依据的AI特征。提供网页编辑器、API、MCP server、CLI和Git… | [SAFE](https://agentskillshub.top/skill/theserverlessdev/wsc/) |
+| [tisankanj/slop-check](https://github.com/tisankanj/slop-check) | 11 | git diff 中 AI 代码残留 Linter：吞掉的错误、占位代码、调试日志。CLI、GitHub Action 和 pre-commit hook。 | [SAFE](https://agentskillshub.top/skill/tisankanj/slop-check/) |
 | [Aaron-Bushnell/humanizer](https://github.com/Aaron-Bushnell/humanizer) | 10 | 检测47种AI写作模式，并按5种人类语气重写文本。基于ICML 2025词元概率分布研究的Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/Aaron-Bushnell/humanizer/) |
 | [NorbertBodziony/biome-anti-slop](https://github.com/NorbertBodziony/biome-anti-slop) | 9 | Biome GritQL 规则：拒绝证据不足的 TypeScript 模式 | [SAFE](https://agentskillshub.top/skill/NorbertBodziony/biome-anti-slop/) |
 | [aplaceforallmystuff/claude-slop-detector](https://github.com/aplaceforallmystuff/claude-slop-detector) | 9 | 用于检测内容中 AI 生成写作模式（slop）的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/aplaceforallmystuff/claude-slop-detector/) |
 | [apoapostolov/humanizer](https://github.com/apoapostolov/humanizer) | 9 | Humanizer 是一种 AI 写作 skill，可检测并改写 AI 文本特征，保留原意、匹配受众和语气，减少夸张与冗余，使内容更自然具体。 | [SAFE](https://agentskillshub.top/skill/apoapostolov/humanizer/) |
 | [dripips/plain-prose](https://github.com/dripips/plain-prose) | 9 | 去除英语、俄语和德语文章中 AI 写作模式的 agent skill，合并 stop-slop 和 avoid-ai-writing，加入零依赖检查器。 | [SAFE](https://agentskillshub.top/skill/dripips/plain-prose/) |
-| [tisankanj/slop-check](https://github.com/tisankanj/slop-check) | 9 | git diff 中 AI 代码残留 Linter：吞掉的错误、占位代码、调试日志。CLI、GitHub Action 和 pre-commit hook。 | [SAFE](https://agentskillshub.top/skill/tisankanj/slop-check/) |
 | [dante01yoon/slop-zero](https://github.com/dante01yoon/slop-zero) | 8 | 标记英文、韩文、中文和西班牙文草稿中像 AI 写的短语，说明原因并提供修改建议。离线 CLI 与 MCP 服务器。 | [SAFE](https://agentskillshub.top/skill/dante01yoon/slop-zero/) |
 | [infoslack/anti-slop-py](https://github.com/infoslack/anti-slop-py) | 8 | 用于拒绝低证据 Python 模式的严格 lint 规则 | [SAFE](https://agentskillshub.top/skill/infoslack/anti-slop-py/) |
 | [kimhons/humanize](https://github.com/kimhons/humanize) | 8 | Claude Code反低质：skill+scorer+agent+hook+常开规则；38种AI写作模式，覆盖学术等四类，扩展@blader/humaniz… | [SAFE](https://agentskillshub.top/skill/kimhons/humanize/) |
@@ -397,20 +397,20 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 25.9k | Humanizer 中文版：Claude Code skill，用于去除文本中的 AI 生成痕迹。 | [SAFE](https://agentskillshub.top/skill/op7418/Humanizer-zh/) |
-| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | 11.6k | 基于283万字语料统计的去AI味skill | [SAFE](https://agentskillshub.top/skill/larashero3-dotcom/lieflat-less-ai-tone/) |
+| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 26.0k | Humanizer 中文版：Claude Code skill，用于去除文本中的 AI 生成痕迹。 | [SAFE](https://agentskillshub.top/skill/op7418/Humanizer-zh/) |
+| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | 11.7k | 基于283万字语料统计的去AI味skill | [SAFE](https://agentskillshub.top/skill/larashero3-dotcom/lieflat-less-ai-tone/) |
 | [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) | 3.2k | 中文优先的去 AI 味改写 skill：保留事实，按场景改写，可直接发布，支持 Codex、Claude Code、Cursor、ChatGPT | [SAFE](https://agentskillshub.top/skill/MrGeDiao/shuorenhua/) |
 | [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | 1.3k | 「说人话」：繁体中文去 AI 味改写 skill，识别 38 种 AI 写作痕迹，校正大陆用语和半角标点，供 Claude Code、Codex、Cursor… | [SAFE](https://agentskillshub.top/skill/Raymondhou0917/speak-human-tw/) |
-| [LifelongLazyLearner/qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | 1.2k | 去除简体中文 AI 写作痕迹的 Chinese humanizer skill | [SAFE](https://agentskillshub.top/skill/LifelongLazyLearner/qu-ai-wei/) |
+| [LifelongLazyLearner/qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | 1.3k | 去除简体中文 AI 写作痕迹的 Chinese humanizer skill | [SAFE](https://agentskillshub.top/skill/LifelongLazyLearner/qu-ai-wei/) |
 | [OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) | 1.1k | 去AI味提示词：作家增强 SKILL | [SAFE](https://agentskillshub.top/skill/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL/) |
-| [Liuxiangjian-ai/official-document-skill](https://github.com/Liuxiangjian-ai/official-document-skill) | 520 | 面向公文写作的 skill，基于数百篇报刊文章总结，生成规范、稳妥、具体的公文 | [SAFE](https://agentskillshub.top/skill/Liuxiangjian-ai/official-document-skill/) |
+| [Liuxiangjian-ai/official-document-skill](https://github.com/Liuxiangjian-ai/official-document-skill) | 523 | 面向公文写作的 skill，基于数百篇报刊文章总结，生成规范、稳妥、具体的公文 | [SAFE](https://agentskillshub.top/skill/Liuxiangjian-ai/official-document-skill/) |
 | [redbaronyyyyy-eng/humanizer-zh-academic](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) | 441 | 降低中文学术写作 AIGC 检测率的 Claude Code Skill | [SAFE](https://agentskillshub.top/skill/redbaronyyyyy-eng/humanizer-zh-academic/) |
-| [Hyacehila/humanizer-zh-next](https://github.com/Hyacehila/humanizer-zh-next) | 294 | 去除中文文本 AI 写作痕迹的 skill，基于 blader/humanizer 和 op7418/humanizer-zh | [SAFE](https://agentskillshub.top/skill/Hyacehila/humanizer-zh-next/) |
-| [ai-zixun/humanizer-zh](https://github.com/ai-zixun/humanizer-zh) | 246 | humanizer-zh 是兼容 Codex、Claude Code 和 OpenClaw 的中文去 AI 味 skill，用于重写、润色和审阅长文本。 | [SAFE](https://agentskillshub.top/skill/ai-zixun/humanizer-zh/) |
+| [Hyacehila/humanizer-zh-next](https://github.com/Hyacehila/humanizer-zh-next) | 295 | 去除中文文本 AI 写作痕迹的 skill，基于 blader/humanizer 和 op7418/humanizer-zh | [SAFE](https://agentskillshub.top/skill/Hyacehila/humanizer-zh-next/) |
+| [ai-zixun/humanizer-zh](https://github.com/ai-zixun/humanizer-zh) | 249 | humanizer-zh 是兼容 Codex、Claude Code 和 OpenClaw 的中文去 AI 味 skill，用于重写、润色和审阅长文本。 | [SAFE](https://agentskillshub.top/skill/ai-zixun/humanizer-zh/) |
 | [VincentOld/stop-slop-zh](https://github.com/VincentOld/stop-slop-zh) | 123 | 消除中文 AI 写作痕迹的 Claude Skill：拆解排比、去名词化、将抽象主语换成具体细节。灵感来自 hardikpandya/stop-slop。 | [SAFE](https://agentskillshub.top/skill/VincentOld/stop-slop-zh/) |
 | [LCY000/zh-tw-writing](https://github.com/LCY000/zh-tw-writing) | 106 | 优化 AI 生成中文的工具，减少翻译腔与 AI 味，支持 Claude、Codex 与 ChatGPT，附检查脚本。 | [SAFE](https://agentskillshub.top/skill/LCY000/zh-tw-writing/) |
-| [cangtianhuang/humanizer-academic-zh](https://github.com/cangtianhuang/humanizer-academic-zh) | 91 | Humanizer 中文学术版，Claude Code Skills/System Prompt，中文学术论文去AI痕迹提示词 | [SAFE](https://agentskillshub.top/skill/cangtianhuang/humanizer-academic-zh/) |
-| [mahaonanStart/novel-anti-ai-polish](https://github.com/mahaonanStart/novel-anti-ai-polish) | 91 | 小说去AI味、朱雀AI检测优化与网文精修通用 Agent Skill，基于650部网文统计语言模型，支持零依赖~15ms本地检测及快速、深度、朱雀报告微调。 | [SAFE](https://agentskillshub.top/skill/mahaonanStart/novel-anti-ai-polish/) |
+| [mahaonanStart/novel-anti-ai-polish](https://github.com/mahaonanStart/novel-anti-ai-polish) | 97 | 小说去AI味、朱雀AI检测优化与网文精修通用 Agent Skill，基于650部网文统计语言模型，支持零依赖~15ms本地检测及快速、深度、朱雀报告微调。 | [SAFE](https://agentskillshub.top/skill/mahaonanStart/novel-anti-ai-polish/) |
+| [cangtianhuang/humanizer-academic-zh](https://github.com/cangtianhuang/humanizer-academic-zh) | 92 | Humanizer 中文学术版，Claude Code Skills/System Prompt，中文学术论文去AI痕迹提示词 | [SAFE](https://agentskillshub.top/skill/cangtianhuang/humanizer-academic-zh/) |
 | [mengke-wang/zh-humanizer-literary](https://github.com/mengke-wang/zh-humanizer-literary) | 91 | 增强 Codex Skill 的中文去 AI 味与文采，让草稿更像人写。 | [SAFE](https://agentskillshub.top/skill/mengke-wang/zh-humanizer-literary/) |
 | [baibanbao/qu-ai-wei](https://github.com/baibanbao/qu-ai-wei) | 76 | 中文写作的 AI 痕迹清理 skill，合并三家规则并裁决七处矛盾，用于清理中文草稿中的 AI 痕迹。 | [SAFE](https://agentskillshub.top/skill/baibanbao/qu-ai-wei/) |
 | [allenloves/de-ai-tone](https://github.com/allenloves/de-ai-tone) | 67 | 去 AI 味：繁體中文寫作與翻譯的風格規範（Claude Code skill） | [SAFE](https://agentskillshub.top/skill/allenloves/de-ai-tone/) |
@@ -418,15 +418,15 @@
 | [pencil20388-eng/stop-slop-zh](https://github.com/pencil20388-eng/stop-slop-zh) | 55 | 消除中文写作中的 AI 腔：禁用词、标点规则、结构约束与四层质检。支持 Claude Code、Cursor、Codex CLI。 | [SAFE](https://agentskillshub.top/skill/pencil20388-eng/stop-slop-zh/) |
 | [swaylq/humanize-chinese](https://github.com/swaylq/humanize-chinese) | 39 | 中文 AI 文本去痕迹与 Claude/SynthID 水印检查：六段式改写，清理零宽字符和同形字；仅测量 SynthID 残留，不声称可删除。纯 Pytho… | [SAFE](https://agentskillshub.top/skill/swaylq/humanize-chinese/) |
 | [Smith-2758/Humanizer-zh-academic](https://github.com/Smith-2758/Humanizer-zh-academic) | 36 | 大学生学术写作去AI味与反检测提示词指南，将机器腔调改为朴实严谨的学生笔触。 | [SAFE](https://agentskillshub.top/skill/Smith-2758/Humanizer-zh-academic/) |
+| [leeguooooo/stop-slop-zh](https://github.com/leeguooooo/stop-slop-zh) | 30 | 消除中文 AI 写作痕迹的 Claude Skill：拆解排比、去名词化、具体化抽象主语。 | [SAFE](https://agentskillshub.top/skill/leeguooooo/stop-slop-zh/) |
 | [nagameTW/formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) | 30 | 以台灣用語和中文標點重寫 blader/humanizer，含中國用語偵測。支援 Claude Code、Codex、Claude.ai | [SAFE](https://agentskillshub.top/skill/nagameTW/formosa-humanizer/) |
-| [leeguooooo/stop-slop-zh](https://github.com/leeguooooo/stop-slop-zh) | 29 | 消除中文 AI 写作痕迹的 Claude Skill：拆解排比、去名词化、具体化抽象主语。 | [SAFE](https://agentskillshub.top/skill/leeguooooo/stop-slop-zh/) |
-| [acchuang/zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer) | 23 | 繁體中文（台灣）去 AI 味 skill：62 種 AI 寫作特徵、220 組兩岸用語在地化、事實保留檢查（--source）、40 案例 eval 對照實測（0.994 vs 0.87，38/40 全過）。Traditional Chinese (Taiwan) humanizer for Cl… | [SAFE](https://agentskillshub.top/skill/acchuang/zh-tw-humanizer/) |
+| [acchuang/zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer) | 24 | 繁體中文（台灣）去 AI 味 skill：62 種 AI 寫作特徵、220 組兩岸用語在地化、事實保留檢查（--source）、40 案例 eval 對照實測（0.994 vs 0.87，38/40 全過）。Traditional Chinese (Taiwan) humanizer for Cl… | [SAFE](https://agentskillshub.top/skill/acchuang/zh-tw-humanizer/) |
 | [shandaiqiecheng-commits/aigc-humanizer-skill](https://github.com/shandaiqiecheng-commits/aigc-humanizer-skill) | 23 | 面向论文与学术写作的降AIGC率润色工具，减少模板化表达使文本更自然，仅优化表达并保留原文数据与观点。 | [SAFE](https://agentskillshub.top/skill/shandaiqiecheng-commits/aigc-humanizer-skill/) |
 | [0xtresser/cn-humanizer](https://github.com/0xtresser/cn-humanizer) | 22 | 减少 AI 生成内容的 AI 味的 Agent Skill，适用于内容生成和英文翻译。 | [SAFE](https://agentskillshub.top/skill/0xtresser/cn-humanizer/) |
 | [yelban/humanizer.TW](https://github.com/yelban/humanizer.TW) | 20 | 去除文本中 AI 生成痕迹的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/yelban/humanizer.TW/) |
-| [M1kasaYU/paper-expression-editor-skill](https://github.com/M1kasaYU/paper-expression-editor-skill) | 18 | 中文论文与开题报告去AI化表达评阅和改写工具，适用于 Codex | [SAFE](https://agentskillshub.top/skill/M1kasaYU/paper-expression-editor-skill/) |
-| [deedeekong07-alt/fiction-humanizer-zh](https://github.com/deedeekong07-alt/fiction-humanizer-zh) | 18 | 中文小说去AI化写作 skill，用于AI辅助小说创作 | [SAFE](https://agentskillshub.top/skill/deedeekong07-alt/fiction-humanizer-zh/) |
-| [fanjack510-ctrl/chinese-webnovel-editor](https://github.com/fanjack510-ctrl/chinese-webnovel-editor) | 15 | 中文网络小说逐镜头去AI味审查与精修 skill | [SAFE](https://agentskillshub.top/skill/fanjack510-ctrl/chinese-webnovel-editor/) |
+| [M1kasaYU/paper-expression-editor-skill](https://github.com/M1kasaYU/paper-expression-editor-skill) | 19 | 中文论文与开题报告去AI化表达评阅和改写工具，适用于 Codex | [SAFE](https://agentskillshub.top/skill/M1kasaYU/paper-expression-editor-skill/) |
+| [deedeekong07-alt/fiction-humanizer-zh](https://github.com/deedeekong07-alt/fiction-humanizer-zh) | 19 | 中文小说去AI化写作 skill，用于AI辅助小说创作 | [SAFE](https://agentskillshub.top/skill/deedeekong07-alt/fiction-humanizer-zh/) |
+| [fanjack510-ctrl/chinese-webnovel-editor](https://github.com/fanjack510-ctrl/chinese-webnovel-editor) | 16 | 中文网络小说逐镜头去AI味审查与精修 skill | [SAFE](https://agentskillshub.top/skill/fanjack510-ctrl/chinese-webnovel-editor/) |
 | [hellogit2021/avoid-ai-writing-cn](https://github.com/hellogit2021/avoid-ai-writing-cn) | 15 | 知乎社区提供中文写作去AI味插件：说“去掉AI味”即可重写，说“写得不错”可学习新AI词。 | [SAFE](https://agentskillshub.top/skill/hellogit2021/avoid-ai-writing-cn/) |
 | [tentenco/shuorenhua-zh-tw](https://github.com/tentenco/shuorenhua-zh-tw) | 15 | 繁中（台湾）AI腔清理skill：去AI腔、中港用语和简繁错字，教育部标点，七种文体。Claude Code、Codex、Cursor、ChatGPT。 | [SAFE](https://agentskillshub.top/skill/tentenco/shuorenhua-zh-tw/) |
 | [evelynyaxueke/anti-ai-writing-kit-zh](https://github.com/evelynyaxueke/anti-ai-writing-kit-zh) | 10 | 可定制、可维护的中文去 AI 味写作系统，支持写作、编辑、改写、润色和审稿。 | [SAFE](https://agentskillshub.top/skill/evelynyaxueke/anti-ai-writing-kit-zh/) |
@@ -463,6 +463,7 @@
 | [cdrcthv/deslop](https://github.com/cdrcthv/deslop) | 9 | 阻止 AI 垃圾代码进入 PR。用于小型、便于人工审查代码的 agent skill 和命令。 | [SAFE](https://agentskillshub.top/skill/cdrcthv/deslop/) |
 | [gretchenfitze/anti-slop](https://github.com/gretchenfitze/anti-slop) | 8 | Agent skills that keep AI-written TypeScript and React code in check: measure which anti-slop checks a repo needs (strict tsc, sonarjs, knip, jscpd,… | [SAFE](https://agentskillshub.top/skill/gretchenfitze/anti-slop/) |
 | [hikariming/anti-slop](https://github.com/hikariming/anti-slop) | 7 | 教编程agent抵制AI垃圾的skill：简洁易读、诚实的TypeScript、Node.js、Java、Go、Python、Rust、Kotlin和C#代码 | [SAFE](https://agentskillshub.top/skill/hikariming/anti-slop/) |
+| [ruarfff/anti-slop-python](https://github.com/ruarfff/anti-slop-python) | 6 | 带有主观倾向的 pre-commit 规则，用于拦截不良 Python 模式。 | [SAFE](https://agentskillshub.top/skill/ruarfff/anti-slop-python/) |
 | [devmobasa/dotnet-anti-slop](https://github.com/devmobasa/dotnet-anti-slop) | 5 | 面向可靠 C#、ASP.NET Core 和 EF Core 代码的 Roslyn 语义分析器与策略配置 | [SAFE](https://agentskillshub.top/skill/devmobasa/dotnet-anti-slop/) |
 
 <a id="type-design"></a>
@@ -478,29 +479,29 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134.9k | Taste-Skill：让 AI 具备审美，避免生成无聊、千篇一律的内容 | [SAFE](https://agentskillshub.top/skill/Leonxlnx/taste-skill/) |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 132.7k | 为 coding agent 提供设计词汇：精致而大胆地引导，批评与审计式复核，发布前发现 AI 低质内容。 | [SAFE](https://agentskillshub.top/skill/pbakaus/impeccable/) |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73.6k | 适用于 Claude Code、Cursor 和 Codex 的反 AI 垃圾设计 skill。 | [SAFE](https://agentskillshub.top/skill/Nutlope/hallmark/) |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 35.1k | 将凭感觉编写、像 AI 生成的界面转化为经过设计的界面的 Claude skill | [SAFE](https://agentskillshub.top/skill/heydamir/unslop/) |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 135.3k | Taste-Skill：让 AI 具备审美，避免生成无聊、千篇一律的内容 | [SAFE](https://agentskillshub.top/skill/Leonxlnx/taste-skill/) |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 133.6k | 为 coding agent 提供设计词汇：精致而大胆地引导，批评与审计式复核，发布前发现 AI 低质内容。 | [SAFE](https://agentskillshub.top/skill/pbakaus/impeccable/) |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73.8k | 适用于 Claude Code、Cursor 和 Codex 的反 AI 垃圾设计 skill。 | [SAFE](https://agentskillshub.top/skill/Nutlope/hallmark/) |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 35.5k | 将凭感觉编写、像 AI 生成的界面转化为经过设计的界面的 Claude skill | [SAFE](https://agentskillshub.top/skill/heydamir/unslop/) |
 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5.4k | 你的应用像 AI 生成的，unslop-anything 注意到了。发现并修复移动与 Web 应用及网站中 AI 感 UI/UX 的 agent skill。 | [SAFE](https://agentskillshub.top/skill/erkamyaman/unslop-anything/) |
 | [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | 1.5k | AI 生成产品的视觉与文案特征指南，以及扫描项目并清除它们的 Agent Skill。https://killaislop.com | [SAFE](https://agentskillshub.top/skill/yetone/kill-ai-slop/) |
 | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | 1.4k | 用于删去界面和图表文案中 AI 痕迹的 agent skill：眉题标签、01/02/03 编号、机器人解释式说明、装饰徽章和状态点。 | [SAFE](https://agentskillshub.top/skill/felipebasurto/unslop-ui/) |
 | [Yu-369/VibeCurb](https://github.com/Yu-369/VibeCurb) | 1.0k | VibeCurb：为 AI 工作流注入审美，避免 agent 生成乏味的 AI 垃圾内容 | [SAFE](https://agentskillshub.top/skill/Yu-369/VibeCurb/) |
-| [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 944 | Claude Code skill 以电影制作方式指导网站，涵盖提交清单、生成资源、构建和每次发布前执行的 anti-slop linter。 | [SAFE](https://agentskillshub.top/skill/agiwhitelist/auteur/) |
+| [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 945 | Claude Code skill 以电影制作方式指导网站，涵盖提交清单、生成资源、构建和每次发布前执行的 anti-slop linter。 | [SAFE](https://agentskillshub.top/skill/agiwhitelist/auteur/) |
 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | 751 | 面向AI编程agent的艺术指导网页设计引擎与防粗劣过滤：6种WCAG原型、Tailwind v4/shadcn导出、25规则CLI校验修复、5工具MCP服务 | [SAFE](https://agentskillshub.top/skill/mocasus/unprompted/) |
-| [LemonFace0309/charles-skills](https://github.com/LemonFace0309/charles-skills) | 730 | Agent 技能：去套话、润色、非凡工艺、存储清理、Claude 编辑、街机动效 | [SAFE](https://agentskillshub.top/skill/LemonFace0309/charles-skills/) |
+| [LemonFace0309/charles-skills](https://github.com/LemonFace0309/charles-skills) | 738 | Agent 技能：去套话、润色、非凡工艺、存储清理、Claude 编辑、街机动效 | [SAFE](https://agentskillshub.top/skill/LemonFace0309/charles-skills/) |
 | [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 713 | Claude Code设计顾问：反通用UI、风格试衣间、58个真实网站设计系统库 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-design/) |
-| [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 678 | Claude Code skill，基于真实参考图和开发者持久化审美档案生成 UI，避免通用 AI 默认风格。 | [SAFE](https://agentskillshub.top/skill/codeswithroh/tastemaker/) |
+| [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 679 | Claude Code skill，基于真实参考图和开发者持久化审美档案生成 UI，避免通用 AI 默认风格。 | [SAFE](https://agentskillshub.top/skill/codeswithroh/tastemaker/) |
 | [mshumer/unslop](https://github.com/mshumer/unslop) | 576 | 实证检测模型反复使用的默认模式，生成可复用 skill 文件，让输出更具体。 | [SAFE](https://agentskillshub.top/skill/mshumer/unslop/) |
-| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | 541 | 面向 AI 编程 agent 的设计工程系统——以精工级质量交付 UI。安装为 agent skill。 | [SAFE](https://agentskillshub.top/skill/educlopez/ui-craft/) |
-| [mblode/agent-skills](https://github.com/mblode/agent-skills) | 279 | 没人会故意发布 AI 垃圾内容。这些 skill 确保你不会。 | [SAFE](https://agentskillshub.top/skill/mblode/agent-skills/) |
-| [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | 201 | 审查并重写 AI 生成的前端，去除紫色渐变、奶油+陶土色和单色默认样式。附零依赖扫描器，是 avoid-ai-writing 的设计对应工具。 | [SAFE](https://agentskillshub.top/skill/funboy322/avoid-ai-design/) |
+| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | 542 | 面向 AI 编程 agent 的设计工程系统——以精工级质量交付 UI。安装为 agent skill。 | [SAFE](https://agentskillshub.top/skill/educlopez/ui-craft/) |
+| [mblode/agent-skills](https://github.com/mblode/agent-skills) | 281 | 没人会故意发布 AI 垃圾内容。这些 skill 确保你不会。 | [SAFE](https://agentskillshub.top/skill/mblode/agent-skills/) |
+| [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | 205 | 审查并重写 AI 生成的前端，去除紫色渐变、奶油+陶土色和单色默认样式。附零依赖扫描器，是 avoid-ai-writing 的设计对应工具。 | [SAFE](https://agentskillshub.top/skill/funboy322/avoid-ai-design/) |
 | [Logiaweb/limora-unslop](https://github.com/Logiaweb/limora-unslop) | 161 | 免费 Claude skill：使用 Limora AI 为项目绘制图标和横幅并生成对比视频。 | [SAFE](https://agentskillshub.top/skill/Logiaweb/limora-unslop/) |
-| [Laith0003/ux-skill](https://github.com/Laith0003/ux-skill) | 128 | Claude Code、Cursor、Windsurf 设计引擎：确定性反 AI-slop 检查器（152 条规则）；离线运行，不调用 LLM，MIT。 | [SAFE](https://agentskillshub.top/skill/Laith0003/ux-skill/) |
+| [Laith0003/ux-skill](https://github.com/Laith0003/ux-skill) | 130 | Claude Code、Cursor、Windsurf 设计引擎：确定性反 AI-slop 检查器（152 条规则）；离线运行，不调用 LLM，MIT。 | [SAFE](https://agentskillshub.top/skill/Laith0003/ux-skill/) |
 | [h3nryprod01/design-taste](https://github.com/h3nryprod01/design-taste) | 126 | Claude Code / Cowork 的前端设计规范，涵盖字体、配色、动效、组件与反套路。 | [SAFE](https://agentskillshub.top/skill/h3nryprod01/design-taste/) |
-| [avivgerz-hue/unslop](https://github.com/avivgerz-hue/unslop) | 108 | 减少氛围编程应用AI味：72规则UI检查器、WCAG+APCA对比度引擎、10套设计预设，提供React/Next.js/Tailwind的CLI与MCP服务。 | [SAFE](https://agentskillshub.top/skill/avivgerz-hue/unslop/) |
+| [avivgerz-hue/unslop](https://github.com/avivgerz-hue/unslop) | 109 | 减少氛围编程应用AI味：72规则UI检查器、WCAG+APCA对比度引擎、10套设计预设，提供React/Next.js/Tailwind的CLI与MCP服务。 | [SAFE](https://agentskillshub.top/skill/avivgerz-hue/unslop/) |
 | [Gesso-Build/skills](https://github.com/Gesso-Build/skills) | 99 | HTML/CSS 确定性设计审查：73 条专业设计师的生产级反粗糙规则，含精确检测器、幂等自动修复、反粗糙 skill 和 /gesso-critique 命… | [SAFE](https://agentskillshub.top/skill/Gesso-Build/skills/) |
-| [phazurlabs/sumi](https://github.com/phazurlabs/sumi) | 68 | Sumi——Claude Code 的 UX/UI 设计知识库：43 个 skill、168 份参考、37 个命令，反低质设计并提供可审计引用链。使用 /su… | [SAFE](https://agentskillshub.top/skill/phazurlabs/sumi/) |
+| [phazurlabs/sumi](https://github.com/phazurlabs/sumi) | 70 | Sumi——Claude Code 的 UX/UI 设计知识库：43 个 skill、168 份参考、37 个命令，反低质设计并提供可审计引用链。使用 /su… | [SAFE](https://agentskillshub.top/skill/phazurlabs/sumi/) |
 | [stevembarclay/pencilplaybook](https://github.com/stevembarclay/pencilplaybook) | 66 | PencilPlaybook 是 Pencil.dev + Claude Code 的 UI Taste-Skill，结合感知心理学与资深设计约束，减少雷同… | [SAFE](https://agentskillshub.top/skill/stevembarclay/pencilplaybook/) |
 | [2389-research/landing-page-design](https://github.com/2389-research/landing-page-design) | 48 | 用 Vibe Discovery 流程和反 AI 套话原则创建视觉独特的落地页 | [SAFE](https://agentskillshub.top/skill/2389-research/landing-page-design/) |
 | [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) | 39 | 5万多个独特 HTML 演示设计。零依赖。拒绝 AI 垃圾风。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/nghiahsgs/skills-slides/) |
@@ -508,19 +509,19 @@
 | [sva-admin/sv-academy-prom-design](https://github.com/sva-admin/sv-academy-prom-design) | 30 | Claude Code、Cowork 和 Cursor 的设计风格。Prom 是泰语“准备好”的意思。免费学习：loop.sv-academy.org | [SAFE](https://agentskillshub.top/skill/sva-admin/sv-academy-prom-design/) |
 | [Ferousco-dev/anti-slop-design](https://github.com/Ferousco-dev/anti-slop-design) | 27 | Claude Agent Skill，避免生成千篇一律的 AI 设计。 | [SAFE](https://agentskillshub.top/skill/Ferousco-dev/anti-slop-design/) |
 | [kmaida/deslop-skills](https://github.com/kmaida/deslop-skills) | 27 | 用于去除或避免 AI agent 生成的前端 UI 设计和文字内容中的低质内容的 skills。 | [SAFE](https://agentskillshub.top/skill/kmaida/deslop-skills/) |
-| [changemaner/design-taste-frontend](https://github.com/changemaner/design-taste-frontend) | 24 | 反低质前端设计 skill（通用前端设计+deck 模式），含30个真实品牌素材库、清单驱动的风格选择和质量检查关卡 | [SAFE](https://agentskillshub.top/skill/changemaner/design-taste-frontend/) |
+| [changemaner/design-taste-frontend](https://github.com/changemaner/design-taste-frontend) | 26 | 反低质前端设计 skill（通用前端设计+deck 模式），含30个真实品牌素材库、清单驱动的风格选择和质量检查关卡 | [SAFE](https://agentskillshub.top/skill/changemaner/design-taste-frontend/) |
 | [landie3310-bot/Design-master](https://github.com/landie3310-bot/Design-master) | 23 | 30组开源设计skill(297个)、编排器与graph.json，支持Claude Code、Cursor、Codex、Windsurf、Gemini CLI | [SAFE](https://agentskillshub.top/skill/landie3310-bot/Design-master/) |
 | [nickture/skills](https://github.com/nickture/skills) | 22 | Two Agent Skills that help an AI agent make an interface clear, consistent, easy to use and scalable, and Russian text clear and correct (English ver… | [SAFE](https://agentskillshub.top/skill/nickture/skills/) |
 | [marcosnovo/unslop-design](https://github.com/marcosnovo/unslop-design) | 21 | Claude Code等 agent skill：64项设计修复、UI评分脚本和你确认的前后对比。 | [SAFE](https://agentskillshub.top/skill/marcosnovo/unslop-design/) |
 | [Guksu/suta](https://github.com/Guksu/suta) | 19 | 消除 AI 垃圾内容的 UI skill | [SAFE](https://agentskillshub.top/skill/Guksu/suta/) |
 | [mah-claude/anti-slop-website-prompts](https://github.com/mah-claude/anti-slop-website-prompts) | 19 | Meez（meez.design）的15个艺术指导网站构建提示词和反低质设计SKILL.md，适用于Lovable、Bolt、v0、Cursor和Claude… | [SAFE](https://agentskillshub.top/skill/mah-claude/anti-slop-website-prompts/) |
-| [AntonioCardenas/unmistakable](https://github.com/AntonioCardenas/unmistakable) | 14 | 面向编程 agent 的反套路前端设计 skill：禁用紫色渐变、霓虹发光、玻璃卡片、重阴影与混用图标，统一微图形语言，含57条规则离线扫描器和动态设计系统 | [SAFE](https://agentskillshub.top/skill/AntonioCardenas/unmistakable/) |
+| [AntonioCardenas/unmistakable](https://github.com/AntonioCardenas/unmistakable) | 15 | 面向编程 agent 的反套路前端设计 skill：禁用紫色渐变、霓虹发光、玻璃卡片、重阴影与混用图标，统一微图形语言，含57条规则离线扫描器和动态设计系统 | [SAFE](https://agentskillshub.top/skill/AntonioCardenas/unmistakable/) |
 | [kesslerio/ultimate-frontend-design-openclaw-skill](https://github.com/kesslerio/ultimate-frontend-design-openclaw-skill) | 11 | 使用 React、Tailwind、shadcn/ui 创建静态网站，无需设计稿。避免 AI 套路化设计，采用移动优先模式和单文件打包。 | [SAFE](https://agentskillshub.top/skill/kesslerio/ultimate-frontend-design-openclaw-skill/) |
 | [beatra-ai/ai-image-realism-skill](https://github.com/beatra-ai/ai-image-realism-skill) | 10 | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw的AI图像skill：修复塑料皮肤、畸形手脸、重复纹理和光照问题 | [SAFE](https://agentskillshub.top/skill/beatra-ai/ai-image-realism-skill/) |
+| [LearnPrompt/vibecoding-humanizer](https://github.com/LearnPrompt/vibecoding-humanizer) | 9 | UI Agent Skill：13类界面改进规则，含英文原句、中文对照及必要交互。 | [SAFE](https://agentskillshub.top/skill/LearnPrompt/vibecoding-humanizer/) |
 | [wwewtech/anti-slop-design](https://github.com/wwewtech/anti-slop-design) | 9 | 面向 AI agents 的反套路前端与 UI/UX 工程 skill，纠正 AI 设计陈词滥调，执行 1-to-3 UX 层级、触感微交互和输出前七维质量门… | [SAFE](https://agentskillshub.top/skill/wwewtech/anti-slop-design/) |
 | [Hayatelin/taste-skill-zh-CN](https://github.com/Hayatelin/taste-skill-zh-CN) | 8 | Taste Skill 简体中文版——面向 AI agent 的反低质前端设计 skill | [SAFE](https://agentskillshub.top/skill/Hayatelin/taste-skill-zh-CN/) |
 | [Itskindastrange/fe-design-skill](https://github.com/Itskindastrange/fe-design-skill) | 8 | Claude Code 的反低质前端设计 skill，整合 design-impeccable、emil-design-eng 和 design-taste-… | [SAFE](https://agentskillshub.top/skill/Itskindastrange/fe-design-skill/) |
-| [LearnPrompt/vibecoding-humanizer](https://github.com/LearnPrompt/vibecoding-humanizer) | 8 | UI Agent Skill：13类界面改进规则，含英文原句、中文对照及必要交互。 | [SAFE](https://agentskillshub.top/skill/LearnPrompt/vibecoding-humanizer/) |
 | [claudiusararu/unslop-ui-skill](https://github.com/claudiusararu/unslop-ui-skill) | 8 | 防止 AI 生成千篇一律的 AI 风界面：反套话设计 skill，收录约 100 条 AI 设计特征，适用于 Claude Code、Cursor、v0 等。 | [SAFE](https://agentskillshub.top/skill/claudiusararu/unslop-ui-skill/) |
 | [saidkaban/evalmedia](https://github.com/saidkaban/evalmedia) | 7 | 停止 AI 垃圾内容 | [SAFE](https://agentskillshub.top/skill/saidkaban/evalmedia/) |
 | [Masai2005/deslop](https://github.com/Masai2005/deslop) | 6 | Agent skill，用于发现并移除 Web 和移动端 UI 中的低质 AI 模式，并按明确的优秀设计标准进行构建。 | [SAFE](https://agentskillshub.top/skill/Masai2005/deslop/) |
@@ -547,16 +548,16 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | 19.9k | 去除文章中 AI 痕迹的 skill 文件 | [SAFE](https://agentskillshub.top/skill/hardikpandya/stop-slop/) |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 12.0k | AI 编程 agent 筛除通用 AI 生成的 UI 设计、文本和代码的规则。 | [SAFE](https://agentskillshub.top/skill/miqdadbadjuber/anti-slop/) |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 12.1k | AI 编程 agent 筛除通用 AI 生成的 UI 设计、文本和代码的规则。 | [SAFE](https://agentskillshub.top/skill/miqdadbadjuber/anti-slop/) |
 | [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) | 8.2k | 去除论文和NSF/NIH基金申请中的AI写作痕迹，保持学术文风，让论断有据。适用于 Claude Code、Codex 和 MorphMind 的 skill | [SAFE](https://agentskillshub.top/skill/AIScientists-Dev/academic-humanizer/) |
 | [alexgreensh/attention-span](https://github.com/alexgreensh/attention-span) | 1.7k | 让你的 agent 说人话。为 Claude Code、Codex 等提供 ADHD 友好的输出风格，关注内容而非 token。 | [SAFE](https://agentskillshub.top/skill/alexgreensh/attention-span/) |
 | [NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste) | 1.2k | 让GPT-6.2(Sol&Astra)说人话写代码：Codex、Cursor、Claude Code、Grok Build、Kiki等工具提示词与Steer钩子 | [SAFE](https://agentskillshub.top/skill/NB-Corp/gpt-with-taste/) |
-| [realrossmanngroup/no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) | 727 | Claude Code 参考：用 Louis Rossmann 的口吻写作，避免 AI 垃圾。可移植的 CLAUDE.md 和 skills。 | [SAFE](https://agentskillshub.top/skill/realrossmanngroup/no_ai_slop_writing_rules/) |
-| [jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) | 691 | 消除可检测 AI 模式的 AI 写作 skill，支持 Claude Code、Codex、Cursor、Gemini CLI 等 agent。 | [SAFE](https://agentskillshub.top/skill/jalaalrd/anti-ai-slop-writing/) |
+| [realrossmanngroup/no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) | 738 | Claude Code 参考：用 Louis Rossmann 的口吻写作，避免 AI 垃圾。可移植的 CLAUDE.md 和 skills。 | [SAFE](https://agentskillshub.top/skill/realrossmanngroup/no_ai_slop_writing_rules/) |
+| [jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) | 695 | 消除可检测 AI 模式的 AI 写作 skill，支持 Claude Code、Codex、Cursor、Gemini CLI 等 agent。 | [SAFE](https://agentskillshub.top/skill/jalaalrd/anti-ai-slop-writing/) |
 | [iKora128/stop-ai-slop-jp](https://github.com/iKora128/stop-ai-slop-jp) | 497 | 去除日语文章 AI 痕迹的 Claude skill | [SAFE](https://agentskillshub.top/skill/iKora128/stop-ai-slop-jp/) |
 | [stephenturner/skill-deslop](https://github.com/stephenturner/skill-deslop) | 465 | 去除科学写作中的 AI 痕迹 | [SAFE](https://agentskillshub.top/skill/stephenturner/skill-deslop/) |
-| [matsuikentaro1/humanizer_academic](https://github.com/matsuikentaro1/humanizer_academic) | 338 | 用于去除学术医学论文中 AI 生成痕迹的 Claude Code skill，使其更自然、专业。 | [SAFE](https://agentskillshub.top/skill/matsuikentaro1/humanizer_academic/) |
-| [FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) | 172 | 120种让文字读起来像AI垃圾内容的模式，附带适用于Claude Code和Codex的agent skill。 | [SAFE](https://agentskillshub.top/skill/FeedHive/ai-slop-detector/) |
+| [matsuikentaro1/humanizer_academic](https://github.com/matsuikentaro1/humanizer_academic) | 340 | 用于去除学术医学论文中 AI 生成痕迹的 Claude Code skill，使其更自然、专业。 | [SAFE](https://agentskillshub.top/skill/matsuikentaro1/humanizer_academic/) |
+| [FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) | 176 | 120种让文字读起来像AI垃圾内容的模式，附带适用于Claude Code和Codex的agent skill。 | [SAFE](https://agentskillshub.top/skill/FeedHive/ai-slop-detector/) |
 | [gonta223/humanizer-ja](https://github.com/gonta223/humanizer-ja) | 171 | 将AI味日语改写成人类文章的Claude Code skill，含20种模式检查清单和改写指南。 | [SAFE](https://agentskillshub.top/skill/gonta223/humanizer-ja/) |
 | [junbolian/Academic-Humanizer](https://github.com/junbolian/Academic-Humanizer) | 145 | 去除中英文论文中的 AI 语气，核验数字、公式、引文和定理表述不变。 | [SAFE](https://agentskillshub.top/skill/junbolian/Academic-Humanizer/) |
 | [trina-app/community-humanizer](https://github.com/trina-app/community-humanizer) | 89 | Reddit 和 Clien 评论与帖子的拟人化工具，按各社区真实风格撰写，绝不发帖。 | [SAFE](https://agentskillshub.top/skill/trina-app/community-humanizer/) |
@@ -564,8 +565,9 @@
 | [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing) | 27 | 用于编辑文稿，使其读起来不像通用 LLM 输出的 Agent Skill | [SAFE](https://agentskillshub.top/skill/adewale/anti-slop-writing/) |
 | [Rimagination/easyunslop](https://github.com/Rimagination/easyunslop) | 25 | 面向中英文学术写作的论文润色 skill，去除 AI 味和重复表达，保留专业术语、作者风格与证据强度。 | [SAFE](https://agentskillshub.top/skill/Rimagination/easyunslop/) |
 | [SummerRiversound/human-readable-reports](https://github.com/SummerRiversound/human-readable-reports) | 22 | Agent skill：让 AI 撰写的分析和报告文档更易读、更易分享，减少冗长和废话。 | [SAFE](https://agentskillshub.top/skill/SummerRiversound/human-readable-reports/) |
+| [jiutianxvanyin/humanizer-formal](https://github.com/jiutianxvanyin/humanizer-formal) | 22 | 降低商务和学术文本的 AI 生成感，适用于中英文。 | [SAFE](https://agentskillshub.top/skill/jiutianxvanyin/humanizer-formal/) |
 | [rblalock/omakaseagent](https://github.com/rblalock/omakaseagent) | 22 | AI agent 工作的主厨标准：12 条规则、审查关卡与项目记忆，一个 skill，秉持匠心品味，杜绝 AI 劣质产出。 | [SAFE](https://agentskillshub.top/skill/rblalock/omakaseagent/) |
-| [jiutianxvanyin/humanizer-formal](https://github.com/jiutianxvanyin/humanizer-formal) | 21 | 降低商务和学术文本的 AI 生成感，适用于中英文。 | [SAFE](https://agentskillshub.top/skill/jiutianxvanyin/humanizer-formal/) |
+| [ItzYourHacker/no-slop](https://github.com/ItzYourHacker/no-slop) | 10 | 止agent的AI废话：简答、小改、先证后交，适配Claude Code、Codex、Antigravity、Cursor、Gemini CLI等的skill。 | [SAFE](https://agentskillshub.top/skill/ItzYourHacker/no-slop/) |
 | [impactcrew/dont-be-a-sloperator](https://github.com/impactcrew/dont-be-a-sloperator) | 10 | 别做 sloperator。十条基于原则而非禁词的规则，让 AI 不再像 AI。附 /work skill，要求输出前思考。支持 Claude Code、Ch… | [SAFE](https://agentskillshub.top/skill/impactcrew/dont-be-a-sloperator/) |
 | [AvCompDev/humanizer-en](https://github.com/AvCompDev/humanizer-en) | 8 | Claude skill：编辑英文文本，去除赘词和模板化措辞，保留事实与文风。op7418/humanizer-zh 的英文改编版。 | [SAFE](https://agentskillshub.top/skill/AvCompDev/humanizer-en/) |
 | [Dexxter182/humanizer-hu](https://github.com/Dexxter182/humanizer-hu) | 8 | 匈牙利语写作 skill：让 agent 输出不像 AI，含26个示例、文档级决策和无 LLM lint，支持 Claude Code、Codex、Curso… | [SAFE](https://agentskillshub.top/skill/Dexxter182/humanizer-hu/) |
@@ -590,4 +592,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-29。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-30。
