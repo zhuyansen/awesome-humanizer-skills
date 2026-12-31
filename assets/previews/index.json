@@ -309,6 +309,16 @@
   "file": "marcosnovo__unslop-design.gif",
   "still": "marcosnovo__unslop-design.jpg"
  },
+ "matheusmongarde/cara-propria": {
+  "repo": "matheusmongarde/cara-propria",
+  "url": "https://raw.githubusercontent.com/matheusmongarde/cara-propria/HEAD/prints/mamaevireidev-home-1440.jpg",
+  "alt": "Home do mamaevireidev.com.br: céu de afresco, título",
+  "score": -0.4,
+  "type": "image/jpeg",
+  "bytes": 459219,
+  "file": "matheusmongarde__cara-propria.jpg",
+  "still": "matheusmongarde__cara-propria.jpg"
+ },
  "mgiovani/stopslop": {
   "repo": "mgiovani/stopslop",
   "url": "https://raw.githubusercontent.com/mgiovani/stopslop/main/assets/demo.gif",
@@ -338,6 +348,16 @@
   "bytes": 730901,
   "file": "phuryn__work-humanizer.jpg",
   "still": "phuryn__work-humanizer.jpg"
+ },
+ "rissalhedna/skills": {
+  "repo": "rissalhedna/skills",
+  "url": "https://raw.githubusercontent.com/rissalhedna/skills/HEAD/assets/typographic-slides/rule-01.webp",
+  "alt": "Rule 1: One clear focal point",
+  "score": -0.05,
+  "type": "image/webp",
+  "bytes": 151566,
+  "file": "rissalhedna__skills.jpg",
+  "still": "rissalhedna__skills.jpg"
  },
  "sgaofen/humanizer-local-model": {
   "repo": "sgaofen/humanizer-local-model",
@@ -398,5 +418,15 @@
   "bytes": 152229,
   "file": "weijt606__anti-vibe-writing.jpg",
   "still": "weijt606__anti-vibe-writing.jpg"
+ },
+ "wiltodelta/remove-ai-watermarks": {
+  "repo": "wiltodelta/remove-ai-watermarks",
+  "url": "https://raw.githubusercontent.com/wiltodelta/remove-ai-watermarks/main/demo_banana_before.png",
+  "alt": "Image with a visible Gemini watermark",
+  "score": 1.6,
+  "type": "image/png",
+  "bytes": 6027540,
+  "file": "wiltodelta__remove-ai-watermarks.jpg",
+  "still": "wiltodelta__remove-ai-watermarks.jpg"
  }
 }
