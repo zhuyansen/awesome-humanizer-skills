@@ -229,6 +229,16 @@
   "file": "forjd__better-writing.gif",
   "still": "forjd__better-writing.jpg"
  },
+ "freitasbtw/brazilian-humanizer": {
+  "repo": "freitasbtw/brazilian-humanizer",
+  "url": "https://raw.githubusercontent.com/freitasbtw/brazilian-humanizer/HEAD/assets/mascot.png",
+  "alt": "Mascote do Brazilian Humanizer",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 255485,
+  "file": "freitasbtw__brazilian-humanizer.jpg",
+  "still": "freitasbtw__brazilian-humanizer.jpg"
+ },
  "geonwoo-jeong/japanese-humanizer": {
   "repo": "geonwoo-jeong/japanese-humanizer",
   "url": "https://raw.githubusercontent.com/geonwoo-jeong/japanese-humanizer/HEAD/assets/social-preview.png",
@@ -428,5 +438,15 @@
   "bytes": 6027540,
   "file": "wiltodelta__remove-ai-watermarks.jpg",
   "still": "wiltodelta__remove-ai-watermarks.jpg"
+ },
+ "yasirnoori/unslop-dashboard": {
+  "repo": "yasirnoori/unslop-dashboard",
+  "url": "https://raw.githubusercontent.com/yasirnoori/unslop-dashboard/HEAD/images/fintrack.gif",
+  "alt": "Fintrack, before to after",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 3348626,
+  "file": "yasirnoori__unslop-dashboard.gif",
+  "still": "yasirnoori__unslop-dashboard.jpg"
  }
 }
