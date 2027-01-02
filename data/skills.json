@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "source": "https://agentskillshub.top/best/anti-slop/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "blader/humanizer",
    "path": null,
-   "stars": 86452,
+   "stars": 86681,
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "kind": "writing",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "wiltodelta/remove-ai-watermarks",
    "path": null,
-   "stars": 6975,
+   "stars": 6989,
    "description": "Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.",
    "kind": "writing",
    "security_grade": "safe",
@@ -63,7 +63,7 @@
   {
    "repo_full_name": "Nanako0129/sepia",
    "path": null,
-   "stars": 4281,
+   "stars": 4290,
    "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
    "kind": "writing",
    "security_grade": "safe",
@@ -73,7 +73,7 @@
   {
    "repo_full_name": "lynote-ai/humanize-text",
    "path": null,
-   "stars": 3320,
+   "stars": 3324,
    "description": "Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker.",
    "kind": "writing",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "sgaofen/humanizer-local-model",
    "path": null,
-   "stars": 1391,
+   "stars": 1395,
    "description": "Rewrites AI drafts so they read like a person wrote them — runs locally, keeps the facts",
    "kind": "writing",
    "security_grade": "safe",
@@ -103,7 +103,7 @@
   {
    "repo_full_name": "harshaneel/humanize",
    "path": null,
-   "stars": 691,
+   "stars": 692,
    "description": "Best static AI text humanizer. Two research-grounded LLM-agnostic skills that make AI writing sound human and relatable. Nine levers, 50+ peer-reviewed sources, 2024-2026 detection literature.",
    "kind": "writing",
    "security_grade": "safe",
@@ -113,7 +113,7 @@
   {
    "repo_full_name": "adhiprib/humanizer-indonesia",
    "path": null,
-   "stars": 518,
+   "stars": 519,
    "description": "Membuat tulisan AI lebih luwes dan enak dibaca, bukan untuk mengelabui deteksi AI",
    "kind": "writing",
    "security_grade": "safe",
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "yucezerey/turkish-anti-ai-skill",
    "path": null,
-   "stars": 386,
+   "stars": 387,
    "description": "Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi.",
    "kind": "writing",
    "security_grade": "safe",
@@ -173,7 +173,7 @@
   {
    "repo_full_name": "sergebulaev/x-skills",
    "path": null,
-   "stars": 255,
+   "stars": 257,
    "description": "X (Twitter) marketing skills for Claude Code and Codex: write tweets, threads, and replies in your voice, strip AI tells, and publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
    "kind": "writing",
    "security_grade": "safe",
@@ -183,11 +183,21 @@
   {
    "repo_full_name": "MohamedAbdallah-14/unslop",
    "path": null,
-   "stars": 216,
+   "stars": 218,
    "description": "Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups), preserves code/URLs/headings. Plugin for Claude Code, Cursor, Windsurf, Codex, Cline, Copilot, Gemini.",
    "kind": "writing",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jordan-gibbs/prosode",
+   "path": null,
+   "stars": 161,
+   "description": "Open-source AI humanizer and writing-style LoRA trainer (pre-RLHF Qwen3.5-9B-Base, 8GB GPU llama.cpp + MCP) for Claude, ChatGPT & Codex. Passes Pangram 4.1.",
+   "kind": "writing",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -201,19 +211,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "jordan-gibbs/prosode",
+   "repo_full_name": "anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
    "path": null,
-   "stars": 157,
-   "description": "Open-source AI humanizer and writing-style LoRA trainer (pre-RLHF Qwen3.5-9B-Base, 8GB GPU llama.cpp + MCP) for Claude, ChatGPT & Codex. Passes Pangram 4.1.",
-   "kind": "writing",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "anhnx000/viet-nhu-nguoi",
-   "path": null,
-   "stars": 152,
+   "stars": 155,
    "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (76 cases, run on Claude and GPT), no AI-detector tricks. MIT, copies keep the credit link. Viết tiếng Việt bớt giọng AI.",
    "kind": "writing",
    "security_grade": "safe",
@@ -281,6 +281,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "DeaglePC/poteto-distilled",
+   "path": null,
+   "stars": 87,
+   "description": "Distilled AI prompting, X voice & anti-slop writing skill + daily self-evolving Orca Bot blueprint inspired by Lauren Tan (@poteto / 土豆姐).",
+   "kind": "writing",
+   "security_grade": "safe",
+   "language": null,
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "IsaacEryn/humanizer-ko",
    "path": null,
    "stars": 85,
@@ -289,16 +299,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "DeaglePC/poteto-distilled",
-   "path": null,
-   "stars": 84,
-   "description": "Distilled AI prompting, X voice & anti-slop writing skill + daily self-evolving Orca Bot blueprint inspired by Lauren Tan (@poteto / 土豆姐).",
-   "kind": "writing",
-   "security_grade": "safe",
-   "language": null,
-   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "lguz/humanize-writing-skill",
@@ -343,7 +343,7 @@
   {
    "repo_full_name": "forjd/better-writing",
    "path": null,
-   "stars": 69,
+   "stars": 70,
    "description": "An agent skill for prose that sounds clear, specific, and human.",
    "kind": "writing",
    "security_grade": "caution",
@@ -429,6 +429,16 @@
    "security_grade": "safe",
    "language": null,
    "license": null
+  },
+  {
+   "repo_full_name": "minorun365/unslop-ai-text",
+   "path": null,
+   "stars": 46,
+   "description": "AI臭い日本語を、別のAIと一緒に直すスキル",
+   "kind": "writing",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "ferr079/humanizer-fr",
@@ -621,6 +631,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "LeahLiang/humanizer",
+   "path": null,
+   "stars": 15,
+   "description": "降AI率改写Skill，包括知网、维普、Turnitin等AI检测平台。支持中英文，不引入错误、口语或过于复杂的语言，保持可读性和学术规范。官网地址为https://ushallpass.ai/",
+   "kind": "writing",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "OthmanAdi/humanizer-semitic",
    "path": null,
    "stars": 15,
@@ -648,16 +668,6 @@
    "kind": "writing",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "LeahLiang/humanizer",
-   "path": null,
-   "stars": 14,
-   "description": "降AI率改写Skill，包括知网、维普、Turnitin等AI检测平台。支持中英文，不引入错误、口语或过于复杂的语言，保持可读性和学术规范。官网地址为https://ushallpass.ai/",
-   "kind": "writing",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -751,16 +761,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Albert-Lsk/alskai-deai-writer",
-   "path": null,
-   "stars": 10,
-   "description": "去除AI生成文本的AI味，支持4种风格(专业商务/技术科普/亲和对话/学术研究)",
-   "kind": "writing",
-   "security_grade": "safe",
-   "language": "Shell",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "HopLittleBunny/write-like-me",
    "path": null,
    "stars": 10,
@@ -778,6 +778,16 @@
    "kind": "writing",
    "security_grade": "safe",
    "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Albert-Lsk/alskai-deai-writer",
+   "path": null,
+   "stars": 9,
+   "description": "去除AI生成文本的AI味，支持4种风格(专业商务/技术科普/亲和对话/学术研究)",
+   "kind": "writing",
+   "security_grade": "safe",
+   "language": "Shell",
    "license": "MIT"
   },
   {
@@ -963,7 +973,7 @@
   {
    "repo_full_name": "epoko77-ai/im-not-ai",
    "path": null,
-   "stars": 7245,
+   "stars": 7253,
    "description": "AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells",
    "kind": "detector",
    "security_grade": "safe",
@@ -973,7 +983,7 @@
   {
    "repo_full_name": "conorbronsdon/avoid-ai-writing",
    "path": null,
-   "stars": 7138,
+   "stars": 7146,
    "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
    "kind": "detector",
    "security_grade": "safe",
@@ -983,7 +993,7 @@
   {
    "repo_full_name": "dmmulroy/anti-slop",
    "path": null,
-   "stars": 6867,
+   "stars": 6873,
    "description": "Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns",
    "kind": "detector",
    "security_grade": "safe",
@@ -993,7 +1003,7 @@
   {
    "repo_full_name": "Jakeschincariol/linkedin-agent-skill",
    "path": null,
-   "stars": 5150,
+   "stars": 5180,
    "description": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1003,7 +1013,7 @@
   {
    "repo_full_name": "theclaymethod/unslop",
    "path": null,
-   "stars": 1419,
+   "stars": 1422,
    "description": "An agent skill to de-AI your writing",
    "kind": "detector",
    "security_grade": "safe",
@@ -1013,17 +1023,17 @@
   {
    "repo_full_name": "farrashaykar/not-just-x",
    "path": null,
-   "stars": 1198,
+   "stars": 1213,
    "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
    "kind": "detector",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "peakoss/anti-slop",
    "path": null,
-   "stars": 908,
+   "stars": 909,
    "description": "A GitHub action that detects and automatically closes low-quality and AI slop PRs.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1033,7 +1043,7 @@
   {
    "repo_full_name": "ilyautov/humanizer-ru",
    "path": null,
-   "stars": 740,
+   "stars": 742,
    "description": "Помогает очеловечить текст на русском после ChatGPT, Claude и других нейросетей. Убирает нейрослоп, сохраняя смысл и голос автора. Скилл для AI-агентов, редактор для Chrome, онлайн-проверка, CLI и MCP. | Humanize Russian text and remove AI slop.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1043,7 +1053,7 @@
   {
    "repo_full_name": "seyedehsanhadi/sloptrim",
    "path": null,
-   "stars": 462,
+   "stars": 463,
    "description": "A local detector for AI-writing patterns. Scores every prose file your agent saves. Python standard library only, no network, no model.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1053,7 +1063,7 @@
   {
    "repo_full_name": "pablocaeg/sloptotal",
    "path": null,
-   "stars": 381,
+   "stars": 391,
    "description": "Open-source AI text detector and ChatGPT detector: 23 engines, one calibrated score, every number measured on a public benchmark. Self-hosted, runs on CPU.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1093,7 +1103,7 @@
   {
    "repo_full_name": "marmbiz/humanizer-de",
    "path": null,
-   "stars": 262,
+   "stars": 263,
    "description": "Deutscher Text-Humanizer für Claude Code & Codex. Redigiert KI-Floskeln, schützt deine Schreibstimme und prüft 72 deutsche Muster quellentreu.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1113,7 +1123,7 @@
   {
    "repo_full_name": "lynote-ai/humanize-text-skill",
    "path": null,
-   "stars": 244,
+   "stars": 245,
    "description": "Free AI Humanizer: Humanize AI Text Online",
    "kind": "detector",
    "security_grade": "safe",
@@ -1123,7 +1133,7 @@
   {
    "repo_full_name": "manavmishra/ZeroSlop",
    "path": null,
-   "stars": 214,
+   "stars": 216,
    "description": "Open-source Agent Skill that finds and removes AI slop from your writing",
    "kind": "detector",
    "security_grade": "safe",
@@ -1153,7 +1163,7 @@
   {
    "repo_full_name": "tbhb/vale-ai-tells",
    "path": null,
-   "stars": 164,
+   "stars": 165,
    "description": "In today's rapidly evolving landscape, vale-ai-tells is a comprehensive, cutting-edge Vale style package that empowers writers to seamlessly delve into the rich tapestry of AI tells. It's not just a rule set; it's a game-changer that supercharges your prose, unlocks new possibilities, and really lands. Ship cleaner prose. Full stop. 🚀",
    "kind": "detector",
    "security_grade": "safe",
@@ -1173,7 +1183,7 @@
   {
    "repo_full_name": "flamehaven01/AI-SLOP-Detector",
    "path": null,
-   "stars": 139,
+   "stars": 140,
    "description": "Finds code that looks finished but is not, hands it to you or your coding agent, and checks that the warning was not just hidden. Python, JS/TS, Go and Rust; runs locally",
    "kind": "detector",
    "security_grade": "safe",
@@ -1273,7 +1283,7 @@
   {
    "repo_full_name": "qin1473692580-ux/oh-story-claudecode",
    "path": null,
-   "stars": 96,
+   "stars": 97,
    "description": "网文/小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程",
    "kind": "detector",
    "security_grade": "safe",
@@ -1321,6 +1331,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "huangziyuan-general/dsh-novel-forge",
+   "path": null,
+   "stars": 83,
+   "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "Nimblesite/Deslop",
    "path": null,
    "stars": 82,
@@ -1341,19 +1361,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "huangziyuan-general/dsh-novel-forge",
-   "path": null,
-   "stars": 81,
-   "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
-   "kind": "detector",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "Apache-2.0"
-  },
-  {
    "repo_full_name": "AgriciDaniel/anti-slop",
    "path": null,
-   "stars": 80,
+   "stars": 81,
    "description": "Find and repair substance defects in AI-assisted prose, code, docs, and agent output. Reports defects, never authorship. Structural tests over model judgement, because LLM judges agree with human slop labels at chance.",
    "kind": "detector",
    "security_grade": "safe",
@@ -1363,7 +1373,7 @@
   {
    "repo_full_name": "etodanik/deslop",
    "path": null,
-   "stars": 72,
+   "stars": 73,
    "description": "Use psycholinguistics to deslop your agent's sloppy prose",
    "kind": "detector",
    "security_grade": "safe",
@@ -1393,7 +1403,7 @@
   {
    "repo_full_name": "humanizerai/agent-skills",
    "path": null,
-   "stars": 63,
+   "stars": 64,
    "description": "HumanizerAI Agent Skills for Claude Code and Codex - AI detection and text humanization",
    "kind": "detector",
    "security_grade": "safe",
@@ -1405,6 +1415,16 @@
    "path": null,
    "stars": 62,
    "description": "End-to-end implementation of an AI writing detector",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "pedrambuilds/linkedin-agent-skill",
+   "path": null,
+   "stars": 62,
+   "description": "Eleven Claude skills that run your LinkedIn with you, plus the humanizer that strips AI tells and scores every draft. Nothing posts without your yes.",
    "kind": "detector",
    "security_grade": "safe",
    "language": "Python",
@@ -1428,16 +1448,6 @@
    "kind": "detector",
    "security_grade": "safe",
    "language": "Shell",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "pedrambuilds/linkedin-agent-skill",
-   "path": null,
-   "stars": 60,
-   "description": "Eleven Claude skills that run your LinkedIn with you, plus the humanizer that strips AI tells and scores every draft. Nothing posts without your yes.",
-   "kind": "detector",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -1631,6 +1641,16 @@
    "license": null
   },
   {
+   "repo_full_name": "SalZaki/antislop",
+   "path": null,
+   "stars": 14,
+   "description": "Claude Code plugin with skills for removing AI-generated tells from writing. Humanize prose without losing your voice.",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "forint573/human-copywrite",
    "path": null,
    "stars": 14,
@@ -1645,16 +1665,6 @@
    "path": null,
    "stars": 14,
    "description": "Codex / Claude Code skill for Turnitin AI detection, similarity checking, and AI text humanization.  With this skill, you can get Turnitin AI detection and similarity reports before submitting your document — usually within 10 minutes. You can also humanize your text to reduce AI detection scores and make AI-assisted writing sound more natural.",
-   "kind": "detector",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "SalZaki/antislop",
-   "path": null,
-   "stars": 13,
-   "description": "Claude Code plugin with skills for removing AI-generated tells from writing. Humanize prose without losing your voice.",
    "kind": "detector",
    "security_grade": "safe",
    "language": "Python",
@@ -1701,6 +1711,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "tisankanj/slop-check",
+   "path": null,
+   "stars": 13,
+   "description": "Linter for leftovers of AI-generated code in your git diff: swallowed errors, placeholder code, debug logs. CLI, GitHub Action and pre-commit hook.",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "tomerose/stop-slop",
    "path": null,
    "stars": 13,
@@ -1728,16 +1748,6 @@
    "kind": "detector",
    "security_grade": "safe",
    "language": null,
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "tisankanj/slop-check",
-   "path": null,
-   "stars": 12,
-   "description": "Linter for leftovers of AI-generated code in your git diff: swallowed errors, placeholder code, debug logs. CLI, GitHub Action and pre-commit hook.",
-   "kind": "detector",
-   "security_grade": "safe",
-   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -1771,6 +1781,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "rekty/deslop",
+   "path": null,
+   "stars": 11,
+   "description": null,
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "theserverlessdev/wsc",
    "path": null,
    "stars": 11,
@@ -1788,6 +1808,16 @@
    "kind": "detector",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Yan-W-u/zh-novel-writing-toolkit",
+   "path": null,
+   "stars": 10,
+   "description": "中文长篇小说写作工具集：写作教练（立意/结构/场景/对话/视角/改稿定位）+ 去 AI 味（通用 A–F 组、DeepSeek DS1–DS13）+ 标点句长检查 MCP。装进编辑器即用。",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -1841,16 +1871,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Yan-W-u/zh-novel-writing-toolkit",
-   "path": null,
-   "stars": 8,
-   "description": "中文长篇小说写作工具集：写作教练（立意/结构/场景/对话/视角/改稿定位）+ 去 AI 味（通用 A–F 组、DeepSeek DS1–DS13）+ 标点句长检查 MCP。装进编辑器即用。",
-   "kind": "detector",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "dante01yoon/slop-zero",
    "path": null,
    "stars": 8,
@@ -1879,6 +1899,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "machina-exm/humanizer-pro",
+   "path": null,
+   "stars": 8,
+   "description": "Deterministic + editorial AI-slop killer skill for coding agents. Zero deps, 0-100 local slop scorer, fact preservation guard, 5 style modes & PostToolUse hook.",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
   },
   {
    "repo_full_name": "oxmumu3/ui-deslop",
@@ -2011,6 +2041,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "jvallejoarguez/deslop-game",
+   "path": null,
+   "stars": 6,
+   "description": "AI slop bingo for your game: find what nobody chose and decide something better. A Claude Code skill.",
+   "kind": "detector",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "lokicik/novel-idea-hunter",
    "path": null,
    "stars": 6,
@@ -2123,7 +2163,7 @@
   {
    "repo_full_name": "op7418/Humanizer-zh",
    "path": null,
-   "stars": 26055,
+   "stars": 26082,
    "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2133,7 +2173,7 @@
   {
    "repo_full_name": "larashero3-dotcom/lieflat-less-ai-tone",
    "path": null,
-   "stars": 11794,
+   "stars": 11821,
    "description": "一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2143,7 +2183,7 @@
   {
    "repo_full_name": "MrGeDiao/shuorenhua",
    "path": null,
-   "stars": 3226,
+   "stars": 3233,
    "description": "说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2153,7 +2193,7 @@
   {
    "repo_full_name": "Raymondhou0917/speak-human-tw",
    "path": null,
-   "stars": 1324,
+   "stars": 1327,
    "description": "「說人話」：繁體中文的去 AI 味改寫 skill。抓 38 種 AI 寫作痕跡，順手校正中國用語與半形標點，給 Claude Code / Codex / Cursor 用。",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2163,7 +2203,7 @@
   {
    "repo_full_name": "LifelongLazyLearner/qu-ai-wei",
    "path": null,
-   "stars": 1268,
+   "stars": 1271,
    "description": "去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2173,7 +2213,7 @@
   {
    "repo_full_name": "OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
    "path": null,
-   "stars": 1111,
+   "stars": 1112,
    "description": "去AI味提示词-作家增强-SKILL",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2183,7 +2223,7 @@
   {
    "repo_full_name": "Liuxiangjian-ai/official-document-skill",
    "path": null,
-   "stars": 525,
+   "stars": 524,
    "description": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2193,7 +2233,7 @@
   {
    "repo_full_name": "redbaronyyyyy-eng/humanizer-zh-academic",
    "path": null,
-   "stars": 441,
+   "stars": 442,
    "description": "🎓 降低中文学术写作 AIGC 检测率的 Claude Code Skill | Reduce AIGC detection rate for Chinese academic writing",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2213,7 +2253,7 @@
   {
    "repo_full_name": "ai-zixun/humanizer-zh",
    "path": null,
-   "stars": 248,
+   "stars": 250,
    "description": "`humanizer-zh` 是一个兼容 Codex、Claude Code 和 OpenClaw 的中文去 AI 味技能。它用于重写、润色或审阅中文博客、评论、产品分析、newsletter、书稿章节等长文本，让文字更像中文母语者写出来的，而不是翻译腔、模型拼接稿或营销通稿。",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2233,7 +2273,7 @@
   {
    "repo_full_name": "LCY000/zh-tw-writing",
    "path": null,
-   "stars": 107,
+   "stars": 108,
    "description": "讓 AI 寫出的中文讀起來像人寫的，像是減少分號和句號出現頻率、避開 AI 腔和翻譯腔等功能，附檢查腳本。支援 Claude、Codex 與 ChatGPT。",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2243,7 +2283,7 @@
   {
    "repo_full_name": "mahaonanStart/novel-anti-ai-polish",
    "path": null,
-   "stars": 98,
+   "stars": 100,
    "description": "小说去AI味 / 朱雀AI检测优化 / 网文精修通用 Agent Skill（650部经典网文统计语言模型 · 零依赖~15ms本地体检 · 快速/深度/朱雀报告定点微调）— 墨灵团队 InkSpire 开源",
    "kind": "chinese",
    "security_grade": "safe",
@@ -2251,20 +2291,20 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "cangtianhuang/humanizer-academic-zh",
+   "repo_full_name": "mengke-wang/zh-humanizer-literary",
    "path": null,
-   "stars": 91,
-   "description": "Humanizer 中文学术版本，Claude Code Skills/ System Prompt，轻量级中文学术论文去 AI 痕迹提示词——运行迅速，节约 token，开箱即用！",
+   "stars": 92,
+   "description": "中文去 AI 味与文采增强 Codex Skill，汲取 Mengke / 好事风格，让中文草稿更像人写。",
    "kind": "chinese",
    "security_grade": "safe",
    "language": null,
    "license": "MIT"
   },
   {
-   "repo_full_name": "mengke-wang/zh-humanizer-literary",
+   "repo_full_name": "cangtianhuang/humanizer-academic-zh",
    "path": null,
    "stars": 91,
-   "description": "中文去 AI 味与文采增强 Codex Skill，汲取 Mengke / 好事风格，让中文草稿更像人写。",
+   "description": "Humanizer 中文学术版本，Claude Code Skills/ System Prompt，轻量级中文学术论文去 AI 痕迹提示词——运行迅速，节约 token，开箱即用！",
    "kind": "chinese",
    "security_grade": "safe",
    "language": null,
@@ -2381,6 +2421,16 @@
    "license": null
   },
   {
+   "repo_full_name": "deedeekong07-alt/fiction-humanizer-zh",
+   "path": null,
+   "stars": 20,
+   "description": "Chinese fiction de-AI writing skill for AI-assisted novel creation",
+   "kind": "chinese",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "yelban/humanizer.TW",
    "path": null,
    "stars": 20,
@@ -2395,16 +2445,6 @@
    "path": null,
    "stars": 19,
    "description": "论文去AI化表述（论文去AI味、学术论文润色）：面向中文论文与开题报告的表达评阅和去模板化改写 | Chinese academic writing editor for Codex",
-   "kind": "chinese",
-   "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "deedeekong07-alt/fiction-humanizer-zh",
-   "path": null,
-   "stars": 19,
-   "description": "Chinese fiction de-AI writing skill for AI-assisted novel creation",
    "kind": "chinese",
    "security_grade": "safe",
    "language": null,
@@ -2623,7 +2663,7 @@
   {
    "repo_full_name": "peteromallet/desloppify",
    "path": null,
-   "stars": 4339,
+   "stars": 4343,
    "description": "Agent harness to make your slop code well-engineered and beautiful.",
    "kind": "code",
    "security_grade": "safe",
@@ -2733,7 +2773,7 @@
   {
    "repo_full_name": "Leonxlnx/taste-skill",
    "path": null,
-   "stars": 136163,
+   "stars": 136487,
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "kind": "design",
    "security_grade": "safe",
@@ -2743,7 +2783,7 @@
   {
    "repo_full_name": "pbakaus/impeccable",
    "path": null,
-   "stars": 134956,
+   "stars": 135339,
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "kind": "design",
    "security_grade": "safe",
@@ -2753,7 +2793,7 @@
   {
    "repo_full_name": "Nutlope/hallmark",
    "path": null,
-   "stars": 74141,
+   "stars": 74302,
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "kind": "design",
    "security_grade": "safe",
@@ -2763,7 +2803,7 @@
   {
    "repo_full_name": "heydamir/unslop",
    "path": null,
-   "stars": 36225,
+   "stars": 36505,
    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
    "kind": "design",
    "security_grade": "safe",
@@ -2773,11 +2813,21 @@
   {
    "repo_full_name": "erkamyaman/unslop-anything",
    "path": null,
-   "stars": 5619,
+   "stars": 5686,
    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
    "kind": "design",
    "security_grade": "safe",
    "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "yasirnoori/unslop-dashboard",
+   "path": null,
+   "stars": 1682,
+   "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "kind": "design",
+   "security_grade": "safe",
+   "language": "CSS",
    "license": "MIT"
   },
   {
@@ -2793,7 +2843,7 @@
   {
    "repo_full_name": "felipebasurto/unslop-ui",
    "path": null,
-   "stars": 1412,
+   "stars": 1415,
    "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
    "kind": "design",
    "security_grade": "safe",
@@ -2803,7 +2853,7 @@
   {
    "repo_full_name": "Yu-369/VibeCurb",
    "path": null,
-   "stars": 1036,
+   "stars": 1037,
    "description": "VibeCurb - Injects taste into AI workflows to stop agents from generating boring, AI slop.",
    "kind": "design",
    "security_grade": "safe",
@@ -2813,28 +2863,8 @@
   {
    "repo_full_name": "agiwhitelist/auteur",
    "path": null,
-   "stars": 947,
+   "stars": 948,
    "description": "The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship.",
-   "kind": "design",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "yasirnoori/unslop-dashboard",
-   "path": null,
-   "stars": 792,
-   "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
-   "kind": "design",
-   "security_grade": "safe",
-   "language": "CSS",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "mocasus/unprompted",
-   "path": null,
-   "stars": 753,
-   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
    "kind": "design",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -2843,8 +2873,18 @@
   {
    "repo_full_name": "LemonFace0309/charles-skills",
    "path": null,
-   "stars": 752,
+   "stars": 759,
    "description": "Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from my reels",
+   "kind": "design",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "mocasus/unprompted",
+   "path": null,
+   "stars": 754,
+   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
    "kind": "design",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -2883,7 +2923,7 @@
   {
    "repo_full_name": "educlopez/ui-craft",
    "path": null,
-   "stars": 545,
+   "stars": 547,
    "description": "Design engineering system for AI coding agents — ship UI with craft-level quality. Install as an agent skill.",
    "kind": "design",
    "security_grade": "safe",
@@ -2903,7 +2943,7 @@
   {
    "repo_full_name": "funboy322/avoid-ai-design",
    "path": null,
-   "stars": 209,
+   "stars": 211,
    "description": "Audits AI-generated frontend and rewrites it so it stops looking AI-made: purple-gradient slop and the \"tasteful\" defaults (cream + terracotta, mono chrome). Zero-dependency scanner included. The design counterpart to avoid-ai-writing.",
    "kind": "design",
    "security_grade": "safe",
@@ -2913,7 +2953,7 @@
   {
    "repo_full_name": "Logiaweb/limora-unslop",
    "path": null,
-   "stars": 161,
+   "stars": 162,
    "description": "Free Claude skill: unslop your project with its own icons and banner drawn by Limora AI, plus a shareable before/after video.",
    "kind": "design",
    "security_grade": "safe",
@@ -2971,6 +3011,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "stevembarclay/pencilplaybook",
+   "path": null,
+   "stars": 67,
+   "description": "PencilPlaybook is the UI Skills / Taste-Skill for Pencil.dev + Claude Code — a design playbook that gives Claude real perceptual psychology and senior-level guardrails so it stops producing averaged-out AI slop.",
+   "kind": "design",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "matheusmongarde/cara-propria",
    "path": null,
    "stars": 66,
@@ -2978,16 +3028,6 @@
    "kind": "design",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "stevembarclay/pencilplaybook",
-   "path": null,
-   "stars": 66,
-   "description": "PencilPlaybook is the UI Skills / Taste-Skill for Pencil.dev + Claude Code — a design playbook that gives Claude real perceptual psychology and senior-level guardrails so it stops producing averaged-out AI slop.",
-   "kind": "design",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -3071,6 +3111,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "marcosnovo/unslop-design",
+   "path": null,
+   "stars": 22,
+   "description": "An agent skill (Claude Code, Codex, Cursor, Copilot, Gemini CLI…) that makes your app or site stop looking AI-generated: 72 numbered design fixes, scripts that score your UI from 0 to 100 (example: 21 → 100), a hook and a GitHub Action that keep it clean, and a before/after you approve.",
+   "kind": "design",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "nickture/skills",
    "path": null,
    "stars": 22,
@@ -3079,16 +3129,6 @@
    "security_grade": "safe",
    "language": "Shell",
    "license": "CC-BY-4.0"
-  },
-  {
-   "repo_full_name": "marcosnovo/unslop-design",
-   "path": null,
-   "stars": 21,
-   "description": "An agent skill (Claude Code, Codex, Cursor, Copilot, Gemini CLI…) that makes your app or site stop looking AI-generated: 72 numbered design fixes, scripts that score your UI from 0 to 100 (example: 21 → 100), a hook and a GitHub Action that keep it clean, and a before/after you approve.",
-   "kind": "design",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "MIT"
   },
   {
    "repo_full_name": "mah-claude/anti-slop-website-prompts",
@@ -3303,7 +3343,7 @@
   {
    "repo_full_name": "hardikpandya/stop-slop",
    "path": null,
-   "stars": 19925,
+   "stars": 19935,
    "description": "A skill file for removing AI tells from prose",
    "kind": "rules",
    "security_grade": "safe",
@@ -3313,7 +3353,7 @@
   {
    "repo_full_name": "miqdadbadjuber/anti-slop",
    "path": null,
-   "stars": 12180,
+   "stars": 12240,
    "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3323,7 +3363,7 @@
   {
    "repo_full_name": "AIScientists-Dev/academic-humanizer",
    "path": null,
-   "stars": 8275,
+   "stars": 8296,
    "description": "Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3333,7 +3373,7 @@
   {
    "repo_full_name": "alexgreensh/attention-span",
    "path": null,
-   "stars": 1691,
+   "stars": 1692,
    "description": "Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3343,7 +3383,7 @@
   {
    "repo_full_name": "NB-Corp/gpt-with-taste",
    "path": null,
-   "stars": 1198,
+   "stars": 1199,
    "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3353,7 +3393,7 @@
   {
    "repo_full_name": "realrossmanngroup/no_ai_slop_writing_rules",
    "path": null,
-   "stars": 740,
+   "stars": 739,
    "description": "Claude Code reference: write in Louis Rossmann's voice, never like AI slop. Portable CLAUDE.md plus skills.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3383,7 +3423,7 @@
   {
    "repo_full_name": "stephenturner/skill-deslop",
    "path": null,
-   "stars": 466,
+   "stars": 467,
    "description": "De-AI-ify scientific writing",
    "kind": "rules",
    "security_grade": "safe",
@@ -3403,7 +3443,7 @@
   {
    "repo_full_name": "FeedHive/ai-slop-detector",
    "path": null,
-   "stars": 177,
+   "stars": 178,
    "description": "120 patterns that make writing read like AI slop, with an agent skill for Claude Code and Codex.",
    "kind": "rules",
    "security_grade": "safe",
@@ -3413,7 +3453,7 @@
   {
    "repo_full_name": "gonta223/humanizer-ja",
    "path": null,
-   "stars": 172,
+   "stars": 173,
    "description": "AIくさい日本語を人間が書いた文章に変換するClaude Codeスキル。20パターンのチェックリスト+書き換えガイド。",
    "kind": "rules",
    "security_grade": "safe",
@@ -3443,7 +3483,7 @@
   {
    "repo_full_name": "haidrrrry/humanize-ai-writing",
    "path": null,
-   "stars": 34,
+   "stars": 35,
    "description": "Free anti-AI-slop system prompt & skill that makes ChatGPT, Claude, Gemini, Grok & Kimi write like a human. Bans AI tells (delve, tapestry, 'not just X but Y', em-dash overuse) and humanizes output.",
    "kind": "rules",
    "security_grade": "safe",

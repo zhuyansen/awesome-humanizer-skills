@@ -129,15 +129,15 @@
   "file": "alchaincyf__tramstop-skill.jpg",
   "still": "alchaincyf__tramstop-skill.jpg"
  },
- "anhnx000/viet-nhu-nguoi": {
-  "repo": "anhnx000/viet-nhu-nguoi",
-  "url": "https://raw.githubusercontent.com/anhnx000/viet-nhu-nguoi/HEAD/assets/vi-du-slide.png",
-  "alt": "Tiêu đề slide. Bộ AI làm, 48/100: Chuyển đổi số: Hành trình kiến tạo giá trị; Tổ",
+ "anhnx000/viet-nhu-nguoi-vietnamese-humanizer": {
+  "repo": "anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
+  "url": "https://raw.githubusercontent.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer/HEAD/assets/vi-du-slide.png",
+  "alt": "Tiêu đề slide. Bộ AI làm, 48/100, bảy tiêu đề đều là nhãn. Bộ làm theo skill, 0/",
   "score": -0.15,
   "type": "image/png",
-  "bytes": 145210,
-  "file": "anhnx000__viet-nhu-nguoi.jpg",
-  "still": "anhnx000__viet-nhu-nguoi.jpg"
+  "bytes": 165469,
+  "file": "anhnx000__viet-nhu-nguoi-vietnamese-humanizer.jpg",
+  "still": "anhnx000__viet-nhu-nguoi-vietnamese-humanizer.jpg"
  },
  "arhamhi/oxfords": {
   "repo": "arhamhi/oxfords",
@@ -299,6 +299,16 @@
   "file": "kjmagnan1s__anti-slop.gif",
   "still": "kjmagnan1s__anti-slop.jpg"
  },
+ "machina-exm/humanizer-pro": {
+  "repo": "machina-exm/humanizer-pro",
+  "url": "https://raw.githubusercontent.com/machina-exm/humanizer-pro/HEAD/assets/humanizer-pro-loop-light.png",
+  "alt": "How humanizer-pro kills AI slop without dropping facts",
+  "score": -0.2,
+  "type": "image/png",
+  "bytes": 418478,
+  "file": "machina-exm__humanizer-pro.jpg",
+  "still": "machina-exm__humanizer-pro.jpg"
+ },
  "makim-414/taster": {
   "repo": "makim-414/taster",
   "url": "https://raw.githubusercontent.com/makim-414/taster/HEAD/apps/web/public/compare/after-780.jpg",
@@ -358,6 +368,16 @@
   "bytes": 730901,
   "file": "phuryn__work-humanizer.jpg",
   "still": "phuryn__work-humanizer.jpg"
+ },
+ "rekty/deslop": {
+  "repo": "rekty/deslop",
+  "url": "https://raw.githubusercontent.com/rekty/deslop/HEAD/assets/screenshot.png",
+  "alt": "Deslop",
+  "score": -2.55,
+  "type": "image/png",
+  "bytes": 204697,
+  "file": "rekty__deslop.jpg",
+  "still": "rekty__deslop.jpg"
  },
  "rissalhedna/skills": {
   "repo": "rissalhedna/skills",
